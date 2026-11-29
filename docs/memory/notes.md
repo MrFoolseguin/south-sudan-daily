@@ -1,37 +1,58 @@
 ## Ongoing storylines
 
-### 2027 Electoral Preparations and Voter Registration
-- First seen: 2026-11-28
-- Latest status (2026-11-28): Transporting voter registration materials met violence as a convoy in Nagero County was ambushed four times, leaving a bodyguard dead. In Leer County, local authorities ordered humanitarian aid withheld from citizens who refuse to register. NEC approved a "Chief Identifier" system for citizens lacking formal IDs. SPLM selected Deng Deng Akuei for Northern Bahr el Ghazal governor, while Dr. Gai Chol Paul (People's United Forum) declared for president.
-- What to watch: Transport security along registration corridors, central response to aid coercion in Leer, and neutral application of Chief Identifiers.
+### General Elections 2027 Preparations & State of Emergency Lifted
+* First seen: 2026-11-29
+* Latest status (2026-11-29): The National Elections Commission (NEC) extended voter registration by seven days due to logistical and terrain access barriers after registered voters exceeded 1.3 million. NEC released nomination criteria and fee structures ahead of candidate registration opening Nov 29. President Kiir officially lifted the state of emergency in Lakes, Warrap, Western Bahr el Ghazal, and Unity states to permit political activity. However, Leer County's caretaker commissioner ordered local leaders to deny humanitarian relief to residents who refuse to register to vote.
+* What to watch: Candidate registration rollout, enforcement of aid neutrality in Leer County, and security along rural election transport corridors.
 
-### Market Quality Inspection and Food Safety Enforcement
-- First seen: 2026-11-28
-- Latest status (2026-11-28): Standards authorities stepped up market inspections, destroying expired goods including 808 bags/150 cartons of wheat flour in Juba and 795 packages of flour/soft drinks in Abyei.
-- What to watch: Expanded regulatory enforcement in major trading hubs and impacts on local market supply chains.
+### Sudan Border Tensions & RSF Accusations
+* First seen: 2026-11-29
+* Latest status (2026-11-29): Sudanese Armed Forces commander Gen. Abdel Fattah al-Burhan publicly accused South Sudan, Ethiopia, Chad, and Libya of allowing RSF paramilitary forces to launch attacks from their territories.
+* What to watch: Official diplomatic response from Juba, potential impact on oil transit negotiations, and cross-border security/trade.
 
-### Energy and Resource Sector Expansion
-- First seen: 2026-11-28
-- Latest status (2026-11-28): Government preparing a licensing round for five oil blocks aiming for 400,000 bpd capacity, planning a domestic gold refinery, and receiving a $1B energy investment commitment for 2027 from Egypt's Arcius Energy.
-- What to watch: Execution of oil licensing, implementation of the gold refinery, and structural reforms in petroleum governance.
+### Oil Sector Licensing and Investments
+* First seen: 2026-11-29
+* Latest status (2026-11-29): The government is preparing a five-block oil licensing round. The Ministry of Petroleum is seeking Chinese investments, Triple A Services signed an equipment distribution agreement with China's Zoomlion, and Block B2 terms are being renegotiated for 2027 production targets.
+* What to watch: Launch and bidding results of the five-block licensing round and finalization of Block B2 terms.
 
-### Northern Border Insecurity and Displacement
-- First seen: 2026-11-28
-- Latest status (2026-11-28): Fighting in Sudan (SAF recapturing Khor Maganza in Blue Nile State; RSF drone strikes) is causing population displacement toward South Sudan's northern border.
-- What to watch: Increased humanitarian pressure and refugee influx in border counties.
+### Ministry of Defence Legal Compensation Appeal
+* First seen: 2026-11-29
+* Latest status (2026-11-29): The Ministry of Defence appealed a court judgment ordering it to pay $1,456,020 in compensation to two victims of a November 2024 military shooting in Juba.
+* What to watch: Appellate court ruling and enforcement of judicial compensation awards against defense allocations.
 
 ## Numbers log
-- 2026-11-28: 808 bags and 150 cartons of expired wheat flour destroyed in Juba (Source: Sudans Post)
-- 2026-11-28: 795 packages of expired flour and soft drinks destroyed in Abyei (Source: Eye Radio)
-- 2026-11-28: 65 votes secured by Deng Deng Akuei to win the SPLM primary for Northern Bahr el Ghazal governor (Source: Sudans Post, Eye Radio)
-- 2026-11-28: 400,000 barrels per day production target for five new oil blocks up for licensing (Source: OilPrice.com, Construction Review)
-- 2026-11-28: $1 billion energy investment planned by Arcius Energy (Egypt) for 2027 (Source: Construction Review)
+
+* **2026-11-29**: >1,300,000 registered voters (Source: NEC / Eye Radio)
+* **2026-11-29**: 7-day extension for voter registration (Source: NEC / Eye Radio)
+* **2026-11-29**: 18 operational security vehicles delivered to Warrap State government (Source: Office of the President / Sudans Post)
+* **2026-11-29**: $1,456,020 shooting compensation court award appealed by Ministry of Defence (Source: Eye Radio)
+* **2026-11-29**: ~$800,000,000 spent annually by South Sudan on foreign food imports (Source: UN expert / Eye Radio)
+* **2026-11-29**: $1,020,000,000 arbitration award facing South Sudan in favor of Qatar National Bank (Source: Eye Radio)
+* **2026-11-29**: 808 bags of expired flour disposed in Juba (Source: SSNBS / Sudans Post)
 
 ## Rumors log
-- Claim: Local authorities in Leer County are conditioning emergency food aid on voter registration | Label: Unverified local overreach | Date: 2026-11-28 | Outcome: Directive issued by Caretaker Commissioner Maj. Gen. Stephen Taker Riak Don; unverified whether central government or NEC will reverse it.
-- Claim: South Sudan regional travel is delayed due to administrative bottlenecks in rolling out the EAC e-passport, trailing Somalia's January 2027 launch | Label: Possibly true | Date: 2026-11-28 | Outcome: Technical integration delayed in Juba.
+
+* **Denial of Aid for Non-Registered Voters in Leer**
+  * Claim: Leer County Caretaker Commissioner ordered relief denied to residents who refuse to register to vote.
+  * Label: Possibly true (Local administrative overreach).
+  * Date: 2026-11-29.
+  * Outcome: Unclear whether central authorities in Juba or international aid agencies will permit enforcement.
+
+* **Cross-Border RSF Staging Grounds in South Sudan**
+  * Claim: South Sudan allows RSF forces to launch attacks from its territory.
+  * Label: Unverified (Diplomatic/Political escalation).
+  * Date: 2026-11-29.
+  * Outcome: Asserted directly by Sudan's military chief Gen. Burhan; requires independent verification. Juba maintains an official stance of neutrality.
+
+* **Regional Travel Delays Due to EAC Passport Lag**
+  * Claim: South Sudan lags behind in issuing EAC electronic passports compared to regional peers.
+  * Label: Likely true.
+  * Date: 2026-11-29.
+  * Outcome: Immigration chief publicly defended the validity and international recognition of South Sudan's current national passport.
 
 ## Open questions
-- Will the National Elections Commission or central authorities intervene to prevent local leaders from withholding humanitarian aid to force voter registration?
-- How will the NEC guard against local political bias when relying on local "Chief Identifiers" for citizen verification?
-- Can security forces adequately secure transport corridors in Western Equatoria following fatal ambushes on electoral material convoys?
+
+* Will central government authorities or international aid agencies intervene to stop Leer County officials from conditioning humanitarian aid on voter registration?
+* How will Gen. Burhan's accusations affect Sudan-South Sudan oil transit negotiations and cross-border trade safety?
+* Will lifting the state of emergency in Lakes, Warrap, Western Bahr el Ghazal, and Unity states enable opposition political parties to campaign without local interference?
+* What steps will South Sudan take to manage legal and financial enforcement risks following the $1.02B QNB arbitration award?
