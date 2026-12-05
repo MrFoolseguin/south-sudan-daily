@@ -1,48 +1,46 @@
 ## Ongoing storylines
 
-### Path to February 2027 General Elections
-* **First seen:** 2026-12-04
-* **Latest status (2026-12-04):** Elections are formally set for February 2027. Former Governor Emmanuel Adil Anthony Wani won the SPLM primary for Central Equatoria State governor. Information Minister Ateny Wek Ateny promised protection for journalists and called on state broadcaster SSBC to provide equal coverage to opposition parties.
-* **What to watch:** Candidate selection in remaining states, enforcement of equal media access on SSBC, and voter registration progress.
+### February 2027 General Elections & NEC Nomination Fees
+- First seen: 2026-12-05
+- Latest status (2026-12-05): Civil society and public commentators criticized candidate nomination fees set by the National Elections Commission (NEC) for creating financial barriers to political participation. Meanwhile, civil society, youth, and women's groups in Jonglei State joined voter registration drives, and calls were made for equal state media coverage.
+- What to watch: Whether the NEC revises fee structures, and how independent versus party nominees are handled under electoral laws.
+
+### Humanitarian Crisis & Aid Worker Safety
+- First seen: 2026-12-05
+- Latest status (2026-12-05): UN Secretary-General Guterres warned of severe hunger and famine risks tied to a 62% shortfall in international aid funding, climate shocks, and conflict. UN OCHA reported 42 aid workers killed since January 2026 (including 3 in November) alongside 14 abductions in November. Rising cholera cases reported in Unity State.
+- What to watch: International aid responses and potential security measures for humanitarian personnel.
 
 ### Dr. Riek Machar Special Court Trial
-* **First seen:** 2026-12-04
-* **Latest status (2026-12-04):** Dr. Riek Machar testified in the 133rd court session, stating aerial bombardments and security restrictions impeded Ulang County evacuation efforts following March 2025 clashes. The presiding judge warned security personnel against restricting public courtroom access.
-* **What to watch:** Security compliance with public access rules and upcoming witness testimonies.
+- First seen: 2026-12-05
+- Latest status (2026-12-05): During the 133rd session of his trial, former First Vice President Dr. Riek Machar testified that aerial bombardments and security restrictions in Ulang County hindered evacuation efforts following the March 2025 Nasir clashes.
+- What to watch: Further court proceedings and testimonies.
 
-### Dry-Season Intercommunal Violence and Raids
-* **First seen:** 2026-12-04
-* **Latest status (2026-12-04):** In Rubkona County (Unity State), raiders killed three boys and stole 280 cattle. An ambush in Tonj North County (Warrap State) killed a 28-year-old woman, and an attack on Miny Island (Jonglei State) left dozens feared missing.
-* **What to watch:** Impact of seasonal pastoralist movements on local security and retaliatory raid risks.
+### Russian Economic and Technical Engagements
+- First seen: 2026-12-05
+- Latest status (2026-12-05): The South Sudan National Bureau of Standards held technical talks with Russian representatives on quality standards, while Russian delegations expressed interest in targeted mining and agricultural investments.
+- What to watch: Development of formal commercial agreements or quality standards frameworks.
 
-### Unity State Cholera Outbreak
-* **First seen:** 2026-12-04
-* **Latest status (2026-12-04):** Mayom County reported 100 cholera cases and two deaths over two weeks. Caretaker Health Minister Dak Duop Bichiok requested support to send medical staff to the DRC for Ebola response training.
-* **What to watch:** Medical supply distribution to Mayom County and cross-border health monitoring.
-
-### Energy and Infrastructure Expansion
-* **First seen:** 2026-12-04
-* **Latest status (2026-12-04):** The Elegu border crossing with Uganda officially reopened. The cabinet approved a $2 billion gold-backed road project and announced plans for two domestic oil refineries, while the AfDB approved $39.9 million for a South Sudan–Uganda power interconnector.
-* **What to watch:** Parliamentary/regulatory approvals, funding disbursement, and construction milestones along the Uganda electricity corridor.
+### Northern Bahr el Ghazal Border Health & School Suspension
+- First seen: 2026-12-05
+- Latest status (2026-12-05): Northern Bahr el Ghazal State launched a dry-season livestock vaccination drive along the border with Sudan to manage seasonal pastoralist migration. Separately, the state education ministry suspended City of Glory Secondary School in Aweil for 7 months over a viral video of inappropriate student dancing.
+- What to watch: Livestock disease control outcomes and any appeals regarding the school suspension.
 
 ## Numbers log
-
-* **2026-12-04:** $39.9 million — AfDB funding approved for the South Sudan–Uganda power interconnector project (Source: Channel Africa).
-* **2026-12-04:** $2 billion — Approved cost of gold-backed national road project (Source: Eye Radio).
-* **2026-12-04:** SSP 38.86 million — Accumulated micro-savings by the Blessing Women Group in Korok, Juba (Source: Eye Radio).
-* **2026-12-04:** 100 cases / 2 deaths — Cholera outbreak figures over two weeks in Mayom County, Unity State (Source: Sudans Post).
-* **2026-12-04:** 3 killed / 280 cattle stolen — Casualties and livestock losses from Rubkona County raid (Source: Sudans Post).
+- 62%: Shortfall in international aid funding for South Sudan reported by the UN (2026-12-05, Sudans Post / Al Jazeera).
+- 42: Aid workers killed in South Sudan since January 2026, including 3 in November (2026-12-05, UN OCHA / Addis Standard).
+- 14: Aid workers abducted in November 2026 (2026-12-05, UN OCHA / Addis Standard).
+- SSP 38.86 million: Collective savings accumulated by the Blessing Women Group in Juba's Korok area since July 2023 (2026-12-05, Eye Radio).
+- €94 million (~$101 million): EU humanitarian aid allocated to South Sudan for 2026 (2026-12-05, Brussels Times / Anadolu).
+- 7 months: Length of suspension issued to City of Glory Secondary School in Aweil (2026-12-05, Sudans Post / Eye Radio).
+- 133rd: Session number of Dr. Riek Machar's special court trial (2026-12-05, Eye Radio).
 
 ## Rumors log
-
-* **Claim:** Social media rumors are misinforming the public regarding state decisions and election timelines.
-  * **Label:** Unverified
-  * **Date:** 2026-12-04
-  * **Outcome:** Presidential Press Secretary Arek Aldo Ajou publicly warned that unchecked rumors hinder professional journalism and urged government agencies to release verified information directly.
+- Social media rumors disrupting governance | Label: Unverified | Date: 2026-12-05 | Outcome: Presidential Press Secretary Arek Aldo Ajou warned social media rumors complicate governance and urged prompt official disclosures.
+- NEC nomination fees restricting political entry | Label: Possibly true | Date: 2026-12-05 | Outcome: Unresolved; civic observers demand the NEC lower or withdraw candidate nomination fees.
 
 ## Open questions
-
-* Will state broadcaster SSBC grant equal airtime to opposition parties ahead of the February 2027 elections?
-* How will the government finance and back the newly approved $2 billion road project using national gold reserves?
-* How will the reopening of the Elegu border crossing impact consumer goods pricing and transport costs along the Nimule–Juba corridor?
-* What measures are being deployed to prevent the cholera outbreak in Mayom County from spreading to neighboring payams?
+- Will the National Elections Commission adjust candidate nomination fees before the February 2027 elections?
+- How do candidate qualification rules and fee structures differ for independent candidates versus political party nominees under South Sudan's electoral laws?
+- What measures will be taken to mitigate security risks to aid workers following 42 deaths in 2026 and a 62% aid funding shortfall?
+- Will the South Sudan Revenue Authority's commercial engagement with US-sanctioned Crawford Capital trigger further international scrutiny or sanctions?
+- Will East African Community member states agree to harmonize mobile voice and data tariffs across the region?
