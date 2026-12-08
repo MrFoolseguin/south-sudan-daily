@@ -1,46 +1,56 @@
 ## Ongoing storylines
 
-### February 2027 General Elections & NEC Nomination Fees
-- First seen: 2026-12-05
-- Latest status (2026-12-05): Civil society and public commentators criticized candidate nomination fees set by the National Elections Commission (NEC) for creating financial barriers to political participation. Meanwhile, civil society, youth, and women's groups in Jonglei State joined voter registration drives, and calls were made for equal state media coverage.
-- What to watch: Whether the NEC revises fee structures, and how independent versus party nominees are handled under electoral laws.
+### 2027 General Elections Preparation
+- **First seen:** 2026-12-08
+- **Latest status (2026-12-08):** President Salva Kiir Mayardit officially collected nomination forms from the National Elections Commission to contest the February 2027 general elections.
+- **What to watch:** Ruling party campaign preparations, electoral commission readiness, and opposition responses.
 
-### Humanitarian Crisis & Aid Worker Safety
-- First seen: 2026-12-05
-- Latest status (2026-12-05): UN Secretary-General Guterres warned of severe hunger and famine risks tied to a 62% shortfall in international aid funding, climate shocks, and conflict. UN OCHA reported 42 aid workers killed since January 2026 (including 3 in November) alongside 14 abductions in November. Rising cholera cases reported in Unity State.
-- What to watch: International aid responses and potential security measures for humanitarian personnel.
+### Reintegration of Gen. Stephen Buay Rolnyang
+- **First seen:** 2026-12-08
+- **Latest status (2026-12-08):** Former rebel commander Gen. Stephen Buay Rolnyang returned to Juba following an agreement brokered in Addis Ababa. President Kiir reinstated his rank and promoted him to Lieutenant General in the SSPDF, drawing sharp criticism from his former opposition allies.
+- **What to watch:** Impacts on United People’s Alliance (UPA) coalition stability and political/military realignments within the SSPDF.
 
-### Dr. Riek Machar Special Court Trial
-- First seen: 2026-12-05
-- Latest status (2026-12-05): During the 133rd session of his trial, former First Vice President Dr. Riek Machar testified that aerial bombardments and security restrictions in Ulang County hindered evacuation efforts following the March 2025 Nasir clashes.
-- What to watch: Further court proceedings and testimonies.
+### Trial of Dr. Riek Machar
+- **First seen:** 2026-12-08
+- **Latest status (2026-12-08):** The 134th sitting of the special court trial for former First Vice President Dr. Riek Machar and seven co-accused was adjourned to December 11 due to the illness of Judge Simon Stephen.
+- **What to watch:** Resumption of court proceedings on December 11.
 
-### Russian Economic and Technical Engagements
-- First seen: 2026-12-05
-- Latest status (2026-12-05): The South Sudan National Bureau of Standards held technical talks with Russian representatives on quality standards, while Russian delegations expressed interest in targeted mining and agricultural investments.
-- What to watch: Development of formal commercial agreements or quality standards frameworks.
+### Russian Energy and Mining Sector Cooperation
+- **First seen:** 2026-12-08
+- **Latest status (2026-12-08):** A Russian delegation headed by Deputy Minister of Energy Roman Marshavin met with South Sudanese officials in Juba to discuss expanding oil, energy infrastructure, mining, and agriculture ties.
+- **What to watch:** Formalization of bilateral investment agreements or projects in the energy sector.
 
-### Northern Bahr el Ghazal Border Health & School Suspension
-- First seen: 2026-12-05
-- Latest status (2026-12-05): Northern Bahr el Ghazal State launched a dry-season livestock vaccination drive along the border with Sudan to manage seasonal pastoralist migration. Separately, the state education ministry suspended City of Glory Secondary School in Aweil for 7 months over a viral video of inappropriate student dancing.
-- What to watch: Livestock disease control outcomes and any appeals regarding the school suspension.
+### Resumption of National Exams in Nasir County
+- **First seen:** 2026-12-08
+- **Latest status (2026-12-08):** 35 students sat for national Primary Eight and Senior Four exams in Nasir County, Upper Nile State—the first national exams held in the area in several years following conflict disruptions.
+- **What to watch:** Security stability and educational service coverage in previously conflict-affected areas.
 
 ## Numbers log
-- 62%: Shortfall in international aid funding for South Sudan reported by the UN (2026-12-05, Sudans Post / Al Jazeera).
-- 42: Aid workers killed in South Sudan since January 2026, including 3 in November (2026-12-05, UN OCHA / Addis Standard).
-- 14: Aid workers abducted in November 2026 (2026-12-05, UN OCHA / Addis Standard).
-- SSP 38.86 million: Collective savings accumulated by the Blessing Women Group in Juba's Korok area since July 2023 (2026-12-05, Eye Radio).
-- €94 million (~$101 million): EU humanitarian aid allocated to South Sudan for 2026 (2026-12-05, Brussels Times / Anadolu).
-- 7 months: Length of suspension issued to City of Glory Secondary School in Aweil (2026-12-05, Sudans Post / Eye Radio).
-- 133rd: Session number of Dr. Riek Machar's special court trial (2026-12-05, Eye Radio).
+
+- **$800 million**: Annual food import cost spent by South Sudan (2026-12-08, Eye Radio / UN experts).
+- **$39.9 million**: Additional funding approved by the African Development Fund for electricity infrastructure development (2026-12-08, Eye Radio).
+- **35 students**: Number of candidates sitting for Primary Eight and Senior Four national exams in Nasir County (2026-12-08, Eye Radio).
 
 ## Rumors log
-- Social media rumors disrupting governance | Label: Unverified | Date: 2026-12-05 | Outcome: Presidential Press Secretary Arek Aldo Ajou warned social media rumors complicate governance and urged prompt official disclosures.
-- NEC nomination fees restricting political entry | Label: Possibly true | Date: 2026-12-05 | Outcome: Unresolved; civic observers demand the NEC lower or withdraw candidate nomination fees.
+
+- **Claim:** Opposition leader Gen. Stephen Buay Rolnyang defected without consulting United People’s Alliance (UPA) leadership, showing political inconsistency.
+  - **Label:** Possibly true.
+  - **Date:** 2026-12-08
+  - **Outcome:** UPA leadership (Pagan Amum) and SPLM-IO commanders publicly criticized Buay's return to Juba and reinstatement into the SSPDF.
+
+- **Claim:** A self-proclaimed leadership group took over the South Sudan Chamber of Commerce.
+  - **Label:** Unverified.
+  - **Date:** 2026-12-08
+  - **Outcome:** Ministry of Trade nullified the group's standing; leadership remains unsettled pending full administrative review or standard elections.
+
+- **Claim:** South Sudan and neighboring countries are actively fueling the internal war in Sudan.
+  - **Label:** Unverified.
+  - **Date:** 2026-12-08
+  - **Outcome:** Statement made publicly by a Sudanese tribal leader; uncorroborated by official diplomatic channels.
 
 ## Open questions
-- Will the National Elections Commission adjust candidate nomination fees before the February 2027 elections?
-- How do candidate qualification rules and fee structures differ for independent candidates versus political party nominees under South Sudan's electoral laws?
-- What measures will be taken to mitigate security risks to aid workers following 42 deaths in 2026 and a 62% aid funding shortfall?
-- Will the South Sudan Revenue Authority's commercial engagement with US-sanctioned Crawford Capital trigger further international scrutiny or sanctions?
-- Will East African Community member states agree to harmonize mobile voice and data tariffs across the region?
+
+- Will the special court trial for Dr. Riek Machar resume as scheduled on December 11?
+- How will opposition coalitions adjust following the defection and promotion of Gen. Stephen Buay Rolnyang?
+- What concrete power infrastructure projects will materialize from the Russian delegation talks, $39.9 million AfDB funding, and NELSAP-CU Grand Fulla hydropower studies?
+- How will the government address the $800 million annual food import drain amid ongoing currency devaluation?
