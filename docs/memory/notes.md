@@ -1,50 +1,54 @@
 ## Ongoing storylines
 
-### Unity State Caretaker Electoral Ambitions
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): Caretaker Governor Joseph Nguen Monytuil plans to run in the February 2027 governorship election, directly challenging President Salva Kiir's directive barring caretaker officials from seeking elective office.
-- What to watch: Whether Monytuil formally submits candidate nomination papers to the National Elections Commission or faces executive discipline.
+- **Feb 2027 Election Preparations & Political Maneuvering**
+  - First-seen: 2026-12-10
+  - Latest status (2026-12-10): Gen. Stephen Buay Rolnyang integrated into SSPDF command. Paulino Lukudu Obede (USSP) declared bid for Central Equatoria governor. SPLM Unity State primaries stalled by political disputes. Candidate Tijwog Agwet proposed paying NEC candidate nomination fees in cattle. Ambushes in Jonglei killed Duk County Returning Officer.
+  - What to watch: Mandatory voter signature collection, resolution of Unity State SPLM primaries, NEC response on cattle nomination fees, election staff security.
 
-### Opposition Fractures & Military Leadership
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): UPA Chairman Pagan Amum suspended Gen. Stephen Buay Rolnyang as military chief following Buay's return to Juba and reinstatement into the SSPDF. An internal UPA investigation has been launched.
-- What to watch: Findings of the UPA investigation and further realignment of opposition figures with the Juba government.
+- **Integration of Gen. Stephen Buay Rolnyang into SSPDF**
+  - First-seen: 2026-12-10
+  - Latest status (2026-12-10): Promoted to Lt. Gen and sworn into active SSPDF service by President Kiir following suspension by opposition UPA leadership.
+  - What to watch: Security consolidation in Greater Upper Nile and political fallout within opposition UPA.
 
-### Electoral Coalition Building for 2027
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): The National Agenda Coalition of Political Parties, led by Martin Elia Lomuro, tasked its leadership to seek joint campaign cooperation with the ruling SPLM.
-- What to watch: Formal coalition agreements and SPLM's response ahead of the 2027 vote.
+- **Targeted Rural Insecurity & Ambushes**
+  - First-seen: 2026-12-10
+  - Latest status (2026-12-10): Twic East County ambush killed 3 (including Duk County Returning Officer); SSPDF soldier killed in Ruweng near Abyei border; boda-boda rider killed along Mundri-Maridi road. UNICEF reported 540 children separated from families in Jonglei.
+  - What to watch: Security arrangements for transport corridors and electoral personnel ahead of 2027 vote.
 
-### Civic Restrictions and Checkpoint Demands
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): CIVICUS downgraded South Sudan's civic space rating to "Closed." CEPO reported security officers demanding voter registration cards from citizens traveling across internal checkpoints.
-- What to watch: Potential intervention or policy clarification from national police and military command.
+- **Central Equatoria Governorship & Land Reform**
+  - First-seen: 2026-12-10
+  - Latest status (2026-12-10): USSP candidate Paulino Lukudu Obede launched bid against incumbent Emmanuel Adil Anthony on land admin reform platform. State government confirmed Lodu Payam demolitions will proceed to enforce zoning laws.
+  - What to watch: Electoral battlegrounds over Juba land management and payam registry enforcement.
 
-### Foreign Capital & Security Prerequisites
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): Russia confirmed plans for an expanded delegation visit in January 2027 targeting oil refining, infrastructure, agriculture, and mining. Qatar explicitly stated that domestic security is mandatory to attract private sector investment.
-- What to watch: Outcomes of the January 2027 Russian delegation and Juba's efforts to address security concerns for Qatari investors.
+- **Mandatory Corporate Investment Certificate Deadline**
+  - First-seen: 2026-12-10
+  - Latest status (2026-12-10): Government set Dec 31 deadline for commercial companies to renew investment certificates or face regulatory penalties.
+  - What to watch: Corporate compliance rate and Ministry of Investment enforcement actions after Dec 31.
 
-### Military Discipline and Lifted Emergency Powers
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): SSPDF Commander Brig. Gen. Mayen Mel warned soldiers in Twic County, Warrap State, against exercising emergency powers in civilian affairs following the official lifting of the state of emergency.
-- What to watch: Restoration of civilian authority and reduction of military involvement in local civilian disputes.
-
-### Sudan Border Escalation
-- First-seen: 2026-12-08
-- Latest status (2026-12-08): Egypt issued warnings regarding military escalation in Sudan's Blue Nile state and build-ups along the Sudan-Ethiopia border near Gedaref and Amhara.
-- What to watch: Spillover effects and security implications along South Sudan's eastern and northern borders.
+- **Uganda–South Sudan Regional Power Interconnector**
+  - First-seen: 2026-12-10
+  - Latest status (2026-12-10): Secured $39.9M in additional funding for 400kV high-voltage line reaching Juba. Sub-county grid power restored for first time in 16 years.
+  - What to watch: Transmission line construction progress toward Juba and ancillary electrical contracting opportunities.
 
 ## Numbers log
-- 2026-12-08: 5 million active customers reported by MTN South Sudan (TechAfrica News).
-- 2026-12-08: $2.5 billion U.S. health agreement struck down by Kenya High Court (BBC Africa).
+
+- $39.9M: Additional funding secured for Uganda-South Sudan 400kV power interconnector project (2026-12-10, Energy News Network).
+- 400kV: Capacity of high-voltage transmission line reaching Juba (2026-12-10, Energy News Network).
+- 40: Documented civic and political rights violations recorded between Sept 2024 and Oct 2026 (2026-12-10, Sudans Post).
+- 3: Civilians/officials killed in Twic East County ambulance ambush, including Duk County Returning Officer (2026-12-10, Sudans Post).
+- 540: Children separated from families due to conflict in Jonglei (2026-12-10, Eye Radio / UNICEF).
+- 16 years: Duration of power outage before grid electricity was restored to a sub-county (2026-12-10, AFP.com).
 
 ## Rumors log
-- Security Officers Demanding Voter Cards: Security personnel demanding voter registration cards at internal checkpoints as a condition for movement. Label: Unverified. Date: 2026-12-08. Outcome if known: Pending confirmation via official directives or security audits.
-- Monytuil's Electoral Ambitions: Unity State caretaker Governor Joseph Nguen Monytuil plans to contest the 2027 election despite presidential restriction. Label: Unverified. Date: 2026-12-08. Outcome if known: Pending formal nomination submission.
+
+- Caretaker Governor Monytuil’s Candidacy Defiance: Unity State Caretaker Governor Joseph Nguen Monytuil plans to contest the 2027 state election despite presidential ban on caretaker governors seeking office. | Label: Unverified | Date: 2026-12-10 | Outcome: Monytuil traveled to Juba; pending potential NEC nomination filing or executive intervention.
+- Tribal Motives Behind Lodu Payam Demolitions: Demolitions of unauthorized structures in Lodu Payam target specific ethnic groups from outside Central Equatoria. | Label: Likely baseless | Date: 2026-12-10 | Outcome: Rejected by Minister Naphtali Hassan; demolitions enforce zoning laws and curb illegal land grabbing.
+- Foreign Proxies in Military Contracting: Foreign businessmen in neighboring states act as financial proxies for senior South Sudanese military commanders. | Label: Unverified | Date: 2026-12-10 | Outcome: No formal court filings or public responses issued.
 
 ## Open questions
-- Will President Salva Kiir enforce executive sanctions against caretaker officials who run for office in 2027?
-- How will national police and military leadership respond to reported checkpoint demands for voter registration cards?
-- What will be the outcome of the UPA internal investigation into Stephen Buay Rolnyang?
-- Will Russia's planned January 2027 delegation yield binding economic contracts for infrastructure and refining?
+
+- Will Caretaker Governor Joseph Nguen Monytuil formally file election nomination papers or face executive intervention from Juba?
+- How will the National Elections Commission (NEC) respond to candidate Tijwog Agwet’s proposal to settle nomination fees in cattle?
+- How will SPLM leadership resolve factional disputes stalling primaries in Unity State?
+- What specific filing prerequisites and fee structures will the Ministry of Investment enforce for the Dec 31 corporate renewal deadline?
+- How will security forces secure transit corridors following ambushes in Jonglei, Ruweng, and Western Equatoria?
