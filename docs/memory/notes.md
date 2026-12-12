@@ -1,59 +1,50 @@
 ## Ongoing storylines
 
-### February 2027 General Elections & SPLM Nominations
-* First-seen: 2026-12-11
-* Latest status: 2026-12-11 – President Salva Kiir received his official nomination certificate from the SPLM as its sole presidential candidate. Meanwhile, NEC Chairperson Gabriel Bol Deng requested timely government funding, transport, and security support.
-* What to watch: Government financial allocation to the NEC, election logistics readiness across remote states, and security guarantees.
+### Preparations and Legal Challenges for 2027 General Elections
+* First seen: 2026-12-12
+* Latest status (2026-12-12): Chief Justice Benjamin Baak Deng established 37 specialized dispute courts via Administrative Order No. 4/2026. The Anti-Corruption Commission issued mandatory asset declaration rules for candidates. Meanwhile, 350 voter registration workers in Leer County reported unpaid allowances, and the Supreme Court scheduled a Dec 14 hearing for NAPP's petition challenging the election postponement.
+* What to watch: Supreme Court ruling on Dec 14, NEC resolution of registration worker pay shortfalls, and candidate compliance with asset rules.
 
-### Unity State High-Level Political Reconciliation
-* First-seen: 2026-12-11
-* Latest status: 2026-12-11 – Lt. Gen. Stephen Buay Rolnyang, Presidential Security Adviser Tut Gatluak, and Unity State Caretaker Governor Joseph Nguen Manytuil met in Juba and reconciled, ending a multi-year political feud.
-* What to watch: Whether the realignment of key political and military figures from the Bul community stabilizes local security ahead of state campaign activities.
+### Commission for Truth, Reconciliation and Healing (CTRH) Setup
+* First seen: 2026-12-12
+* Latest status (2026-12-12): The Council of Ministers approved candidate lists for the CTRH under Chapter 5 of the 2018 revitalized peace agreement.
+* What to watch: Formal appointment and operationalization of the CTRH.
 
-### Revenue Authority Reshuffle & Oil Revenue Scrutiny
-* First-seen: 2026-12-11
-* Latest status: 2026-12-11 – The SSRA board approved replacing four senior commissioners in customs, domestic tax, and corporate services. Concurrently, US Ambassador Michael Adler publicly criticized the management of oil revenues amid ongoing civil service pay delays.
-* What to watch: Administrative changes in tax and customs enforcement, and potential donor policy adjustments regarding public financial management.
+### Malakal Civil-Military Base Relocation Demands
+* First seen: 2026-12-12
+* Latest status (2026-12-12): Community representatives in Malakal, Upper Nile State, passed formal resolutions requesting the caretaker government to move military bases away from civilian residential areas.
+* What to watch: Response from the government and armed forces to base relocation demands.
 
-### Jonglei Inter-County Ambulance Ambush Investigation
-* First-seen: 2026-12-11
-* Latest status: 2026-12-11 – Jonglei State authorities directed Twic East County to arrest youth suspected in the December 7 ambulance attack that killed the Duk County Deputy Executive Director and two civilians.
-* What to watch: Apprehension of suspects and preventing further inter-county retaliatory violence along humanitarian transport corridors.
+### Foreign Direct Investment and Resource Block Negotiations
+* First seen: 2026-12-12
+* Latest status (2026-12-12): Russian state energy firms are in talks to acquire stakes in domestic oil blocks. A South Sudanese delegation met Saudi officials in Riyadh regarding investment frameworks. The government mandated corporate investment certificate renewals by Dec 31.
+* What to watch: Progress on Russian oil talks, Saudi investment commitments, and corporate compliance ahead of the Dec 31 deadline.
 
-### Acute Food Insecurity Projections
-* First-seen: 2026-12-11
-* Latest status: 2026-12-11 – UN IPC report projected that 8.7 million people (58% of the population) will face acute food insecurity between April and July 2027.
-* What to watch: International aid mobilization and government resource management to mitigate severe hunger.
+### Western Diplomatic Realignment and Financial Scrutiny
+* First seen: 2026-12-12
+* Latest status (2026-12-12): Canada initiated the closure of its Juba embassy. US diplomats and Troika representatives publicly questioned the management of $25 billion in historical national oil revenues, while the US levied sanctions against a corporate entity linked to senior officials.
+* What to watch: Impact of diplomatic withdrawal on international oversight and responses to public financial management criticism.
 
 ## Numbers log
-
-* 2026-12-11: 8.7 million people projected to face acute food insecurity between April and July 2027 (Source: UN IPC report).
-* 2026-12-11: 58 percent of South Sudan's population facing acute food insecurity by mid-2027 (Source: UN IPC report).
-* 2026-12-11: SSP 29.7 million donated by local businessman Eng. Buom Makur Thou to Panekar Secondary School in Lakes State (Source: Sudans Post).
-* 2026-12-11: SSP 23.7 million allocated specifically to clear three months of teacher salary arrears at Panekar Secondary School (Source: Sudans Post).
-* 2026-12-11: $25 billion in historical oil revenues cited by US officials questioning public management (Source: Radio Tamazuj).
-* 2026-12-11: 3 months of unpaid salaries for civil service/school staff reported in Lakes State (Source: Sudans Post).
+* 37: Specialized election dispute courts designated by Chief Justice Deng (2026-12-12, Sudans Post / Eye Radio)
+* 350: Voter registration workers reporting unpaid allowances in Leer County, Unity State (2026-12-12, Sudans Post)
+* $25,000,000,000: Estimated historical national oil revenues questioned by US and Troika diplomats (2026-12-12, Eye Radio / Sudans Post / Radio Tamazuj)
+* 30 days: Extension of US CDC health entry restrictions covering travelers from South Sudan, Uganda, and DR Congo (2026-12-12, Fragomen)
+* December 14, 2026: Date for Supreme Court hearing on NAPP constitutional petition against election postponement (2026-12-12, Sudans Post)
+* December 31, 2026: Mandatory deadline for registered companies to renew investment certificates (2026-12-12, Sudans Post)
 
 ## Rumors log
-
-### Candidate Paying Election Nomination Fees in Cattle
-* Label: Unverified operational outcome
-* Date: 2026-12-11
-* Outcome: Independent candidate Tijwog Agwet formally requested to pay election registration fees in cattle or have fees reduced; the NEC has not issued an official determination (BBC Africa).
-
-### Foreign Proxies in Military Contracting
-* Label: Unverified
-* Date: 2026-12-11
-* Outcome: Watchdog reports allege foreign business figures act as corporate proxies for senior military commanders (The Sentry via Nile Post); no formal state charges or filings exist in local courts.
-
-### Health Status of Senior Presidential Adviser Kuol Manyang Juuk
-* Label: Baseless rumor disproved
-* Date: 2026-12-11
-* Outcome: The South Sudanese Embassy in Kenya officially confirmed Kuol Manyang is recovering well in Nairobi following public speculation (Sudans Post, Eye Radio).
+* Claim: Independent presidential candidate Tijwog Agwet requested to pay nomination fees in cattle or receive a fee concession.
+  * Label: Unverified / Operational decision pending
+  * Date: 2026-12-12
+  * Outcome: Pending public legal determination by the National Elections Commission.
+* Claim: Rapid Support Forces (RSF) units are building up positions inside Ethiopian territory along the Sudanese border.
+  * Label: Unverified / High regional tension
+  * Date: 2026-12-12
+  * Outcome: Unverified by UN monitors; Egypt initiated diplomatic talks with US and Sudanese officials.
 
 ## Open questions
-
-* Will the National Elections Commission receive requested government funding and security guarantees in time for February 2027 logistics?
-* How will the replacement of four top SSRA commissioners alter domestic tax collection procedures and border trade compliance?
-* Will the reconciliation of Unity State leadership translate into improved local security dynamics ahead of state-level campaigning?
-* Will Twic East County authorities successfully apprehend the suspects involved in the fatal December 7 Duk County ambulance ambush?
+* How will the Supreme Court rule on the Dec 14 petition challenging the legal basis of the election postponement?
+* How will the National Elections Commission address local funding deficits and worker pay grievances in rural counties?
+* Will the National Elections Commission allow presidential candidates to pay filing fees using livestock or non-monetary assets?
+* Will the government relocate military barracks away from civilian residential zones in Malakal?
