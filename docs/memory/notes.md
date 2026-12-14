@@ -1,52 +1,48 @@
 ## Ongoing storylines
 
-### Preparations for February 2027 General Elections
-* First seen: 2026-12-13
-* Latest status (2026-12-13): Caretaker government initiated observer visa processing. The National Elections Commission (NEC) issued an apology over unpaid voter registration staff allowances (including 350 staff in Leer County) caused by an unbudgeted extension, and promised to review complaints regarding nomination fees and political activity restrictions.
-* What to watch: Supreme Court petition hearing on December 14, 2026 regarding the legal challenge to the election postponement, and NEC rulings on candidate fee structures.
+### Mandatory English in Judicial Filings
+* First seen: 2026-12-14
+* Latest status (2026-12-14): Chief Justice Dr. Benjamin Baak Deng issued Judicial Circular No. 6 of 2026 requiring all court submissions to be strictly in English by January 1, 2027.
+* What to watch: Legal sector adaptation, availability of translation services, and impact on Arabic-educated legal professionals.
 
-### Transitional Justice (Chapter 5 Implementation)
-* First seen: 2026-12-13
-* Latest status (2026-12-13): The Council of Ministers formally approved candidate lists for the Truth, Reconciliation and Healing Commission (CTRH).
-* What to watch: Legislation and operational setup of the CTRH.
+### Commission for Truth, Reconciliation and Healing (CTRH) Vetting
+* First seen: 2026-12-14
+* Latest status (2026-12-14): Proposed list of CTRH commissioners moved from cabinet approval to legislative committee vetting.
+* What to watch: Final approval of commissioners by parliament.
 
-### Military Integration and Reconciliation
-* First seen: 2026-12-13
-* Latest status (2026-12-13): Former rebel commander Lt. Gen. Stephen Buay was received at SSPDF headquarters in Bilpam, publicly stating he refrained from targeting national army troops during his rebellion.
-* What to watch: Progress toward command unification goals.
+### Asset Disclosure Mandate for Political Candidates
+* First seen: 2026-12-14
+* Latest status (2026-12-14): Anti-Corruption Commission publicly reminded all leaders and election candidates that declaring income, assets, and liabilities is mandatory prior to taking office.
+* What to watch: Candidate compliance levels ahead of upcoming elections.
 
-### Food Insecurity and Foreign Import Dependency
-* First seen: 2026-12-13
-* Latest status (2026-12-13): International agencies report up to 8.7 million people face severe food insecurity in 2027, while a UN expert reported annual foreign food import spending of $800 million.
-* What to watch: Investments in domestic agricultural supply chains and donor food assistance.
+### Unity State Administrative Boundary Disputes
+* First seen: 2026-12-14
+* Latest status (2026-12-14): Caretaker Governor Joseph Manytuil Wajang revoked payam creations (Pulual, Luom, and Buoth) under Mayiandit County in zones contested with Leer County.
+* What to watch: De-escalation of administrative friction between Leer and Mayiandit county authorities.
 
-### Financial Management and Diplomatic Engagement
-* First seen: 2026-12-13
-* Latest status (2026-12-13): The US and Troika pressed Juba over public revenue management and oil accounting. Meanwhile, Canada's decision to close its embassy drew public criticism from its former ambassador, though UNMISS and Troika partners remain engaged.
-* What to watch: Institutional responses to revenue scrutiny and foreign policy developments in Washington regarding regional sanctions.
+### Election Nomination Fee Revisions
+* First seen: 2026-12-14
+* Latest status (2026-12-14): National Elections Commission (NEC) publicly committed to reviewing candidate fee structures after political parties raised concerns.
+* What to watch: Formal fee adjustments published by the NEC.
 
-### Western Equatoria Highway Security
-* First seen: 2026-12-13
-* Latest status (2026-12-13): Security forces killed three suspected gunmen following an ambush between Kotobi and Kariika on the Mundri-Maridi road.
-* What to watch: Patrol operations along the vital Equatoria trade arterial.
-
-### Demilitarization of Malakal Residential Zones
-* First seen: 2026-12-13
-* Latest status (2026-12-13): Malakal community representatives resolved at a civil society peace conference to request the relocation of military barracks out of civilian residential areas.
-* What to watch: Caretaker authority response to the barracks relocation request.
+### Demilitarization Demands in Malakal
+* First seen: 2026-12-14
+* Latest status (2026-12-14): Community leaders passed a resolution calling for military bases to be moved away from civilian residential zones in Malakal.
+* What to watch: Responses from state authorities and military leadership.
 
 ## Numbers log
-* **8.7 million people**: Projected to face severe food insecurity in 2027 (2026-12-13, International agencies).
-* **$800 million**: Annual South Sudan expenditure on foreign food imports (2026-12-13, UN expert via Eye Radio).
-* **16.3%**: Increase in national oil production reported by the Ministry of Petroleum (2026-12-13, Eye Radio).
-* **350 staff**: Voter registration staff in Leer County facing delayed allowance payments (2026-12-13, Eye Radio).
+
+* 8.7 million: Estimated number of people in South Sudan facing severe acute food insecurity heading into 2027 (2026-12-14, Vatican News / Daily Sabah).
+* SSP 500,000: Fine imposed by Bor County Commissioner for holding unauthorized social gatherings (2026-12-14, Eye Radio).
+* 2 months: Duration of the extension of the UN Security Council Sudan sanctions regime (2026-12-14, US Mission UN / Africanews / Arab News).
 
 ## Rumors log
-* **Filing fees payable in livestock**: Independent presidential candidate Tijwog Agwet requested to pay candidate filing fees in cattle. Label: Unverified / Under administrative review (2026-12-13). Outcome: NEC promised to review overall complaints on nomination fees, but has not formally accepted non-monetary assets.
-* **Western diplomatic disengagement**: Claim that Western partners are disengaging following Canada's embassy closure. Label: Likely baseless / Contested interpretation (2026-12-13). Outcome: Troika and UNMISS remain heavily engaged in oversight; former Canadian ambassador criticized Ottawa's closure decision.
+
+* Western diplomatic presence in South Sudan is collapsing following embassy closures | Label: Unverified / Contested interpretation | Date: 2026-12-14 | Outcome: Canada closed its Juba embassy, but high-level diplomatic engagements (UNMISS, UN Under-Secretary-General Lacroix, Troika) remain active.
+* High election nomination fees will block non-funded political candidates from running | Label: Possibly true / Under institutional review | Date: 2026-12-14 | Outcome: NEC promised to review candidate fee structures.
 
 ## Open questions
-* How will the Supreme Court rule on December 14, 2026 on the petition challenging the election postponement?
-* Will the NEC modify nomination fee levels or permit non-monetary asset payments for candidates?
-* Will caretaker authorities implement the Malakal peace dialogue resolution to relocate military barracks from residential areas?
-* Will the US CDC entry ban covering travelers from South Sudan be extended past January 9, 2027?
+
+* How will Arabic-trained lawyers and local courts transition to mandatory English submissions by the January 1, 2027 deadline?
+* Will the National Elections Commission lower candidate nomination fees following party complaints?
+* Will government and military officials comply with Malakal community demands to relocate military bases out of civilian neighborhoods?
