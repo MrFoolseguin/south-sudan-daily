@@ -1,48 +1,50 @@
 ## Ongoing storylines
 
-### Mandatory English in Judicial Filings
-* First seen: 2026-12-14
-* Latest status (2026-12-14): Chief Justice Dr. Benjamin Baak Deng issued Judicial Circular No. 6 of 2026 requiring all court submissions to be strictly in English by January 1, 2027.
-* What to watch: Legal sector adaptation, availability of translation services, and impact on Arabic-educated legal professionals.
+- **February 2027 General Elections & Legal Challenges**
+  - First seen: 2026-12-15
+  - Latest status (2026-12-15): The Supreme Court mandated that the National Elections Commission (NEC) respond by Thursday to a petition challenging the general election postponement to February 2027. SSOA announced it will not field a presidential candidate and released nine gubernatorial candidates (including Charles Joseph Wani for Central Equatoria). Presidential aspirant Aleu Garang withdrew citing credibility concerns.
+  - What to watch: NEC response to the Supreme Court deadline on Thursday and potential revisions to candidate nomination fees.
 
-### Commission for Truth, Reconciliation and Healing (CTRH) Vetting
-* First seen: 2026-12-14
-* Latest status (2026-12-14): Proposed list of CTRH commissioners moved from cabinet approval to legislative committee vetting.
-* What to watch: Final approval of commissioners by parliament.
+- **Civil Service Wage Backlog and Disbursal**
+  - First seen: 2026-12-15
+  - Latest status (2026-12-15): Ministry of Finance began disbursing September 2026 salaries for civil servants, organized forces, and administrative areas, though multi-month wage backlogs persist across public sectors.
+  - What to watch: Completion of payments across all states and impact on public sector staff retention.
 
-### Asset Disclosure Mandate for Political Candidates
-* First seen: 2026-12-14
-* Latest status (2026-12-14): Anti-Corruption Commission publicly reminded all leaders and election candidates that declaring income, assets, and liabilities is mandatory prior to taking office.
-* What to watch: Candidate compliance levels ahead of upcoming elections.
+- **Central Bank Oversight of Government Borrowing**
+  - First seen: 2026-12-15
+  - Latest status (2026-12-15): Bank of South Sudan Monetary Policy Committee established an internal committee to review and approve all proposed domestic government borrowing.
+  - What to watch: Enforcement of domestic debt limits and effects on credit-driven inflation.
 
-### Unity State Administrative Boundary Disputes
-* First seen: 2026-12-14
-* Latest status (2026-12-14): Caretaker Governor Joseph Manytuil Wajang revoked payam creations (Pulual, Luom, and Buoth) under Mayiandit County in zones contested with Leer County.
-* What to watch: De-escalation of administrative friction between Leer and Mayiandit county authorities.
+- **Expanding Defense Ties with Russia**
+  - First seen: 2026-12-15
+  - Latest status (2026-12-15): Bilateral agreement signed in Juba to send South Sudanese military officers and senior personnel to Russia for advanced training.
+  - What to watch: Reaction from Western diplomatic partners pushing for domestic spending accountability.
 
-### Election Nomination Fee Revisions
-* First seen: 2026-12-14
-* Latest status (2026-12-14): National Elections Commission (NEC) publicly committed to reviewing candidate fee structures after political parties raised concerns.
-* What to watch: Formal fee adjustments published by the NEC.
+- **US Diplomacy and Financial Accountability Scrutiny**
+  - First seen: 2026-12-15
+  - Latest status (2026-12-15): US Ambassador Michael J. Adler publicly questioned management of an estimated $25 billion in historical oil revenues while basic services remain donor-dependent, stating Washington will judge commitments by concrete action.
+  - What to watch: Diplomatic leverage regarding international humanitarian access and aid delivery.
 
-### Demilitarization Demands in Malakal
-* First seen: 2026-12-14
-* Latest status (2026-12-14): Community leaders passed a resolution calling for military bases to be moved away from civilian residential zones in Malakal.
-* What to watch: Responses from state authorities and military leadership.
+- **Equatoria Transport Corridor Security**
+  - First seen: 2026-12-15
+  - Latest status (2026-12-15): Security forces deployed along the Maridi-Mundri-Juba highway in Western Equatoria State following recent road ambushes and abductions.
+  - What to watch: Security of agricultural trade transit into Juba markets.
 
 ## Numbers log
 
-* 8.7 million: Estimated number of people in South Sudan facing severe acute food insecurity heading into 2027 (2026-12-14, Vatican News / Daily Sabah).
-* SSP 500,000: Fine imposed by Bor County Commissioner for holding unauthorized social gatherings (2026-12-14, Eye Radio).
-* 2 months: Duration of the extension of the UN Security Council Sudan sanctions regime (2026-12-14, US Mission UN / Africanews / Arab News).
+- $25 billion: Historical oil revenues questioned by US officials regarding public management (2026-12-15, Frontier Africa Reports / Sudans Post)
+- $5 million / NOK 55 million: Funding committed by Norway for food security and climate adaptation (2026-12-15, Sudans Post / Eye Radio)
+- 8.7 million: People facing severe hunger warnings heading into 2027 (2026-12-15, Sudans Post / Eye Radio)
+- September 2026: Civil service and organized forces salary month currently being disbursed (2026-12-15, Eye Radio)
 
 ## Rumors log
 
-* Western diplomatic presence in South Sudan is collapsing following embassy closures | Label: Unverified / Contested interpretation | Date: 2026-12-14 | Outcome: Canada closed its Juba embassy, but high-level diplomatic engagements (UNMISS, UN Under-Secretary-General Lacroix, Troika) remain active.
-* High election nomination fees will block non-funded political candidates from running | Label: Possibly true / Under institutional review | Date: 2026-12-14 | Outcome: NEC promised to review candidate fee structures.
+- Claim: SSOA faces internal conflict over its Central Equatoria gubernatorial nomination | Label: Likely baseless | Date: 2026-12-15 | Outcome: SSOA leadership formally endorsed Charles Joseph Wani, dismissing division claims.
+- Claim: Parties with multiple internal contenders (such as SPLM-IO) risk immediate disqualification by the electoral commission | Label: Unverified / Contested interpretation | Date: 2026-12-15 | Outcome: NEC clarified that internal party competition is an internal matter and does not disqualify eligible candidates.
+- Claim: High candidate nomination fees set by the NEC will systematically exclude independent and smaller party candidates | Label: Unverified / Pending administrative action | Date: 2026-12-15 | Outcome: NEC committed to reviewing fee structures, but formal lower revisions are not yet published.
 
 ## Open questions
 
-* How will Arabic-trained lawyers and local courts transition to mandatory English submissions by the January 1, 2027 deadline?
-* Will the National Elections Commission lower candidate nomination fees following party complaints?
-* Will government and military officials comply with Malakal community demands to relocate military bases out of civilian neighborhoods?
+- How will the Supreme Court and NEC handle the legal deadline on Thursday regarding the general election postponement?
+- Will the Central Bank's internal committee successfully limit unbacked domestic spending and credit inflation?
+- Will security deployments along the Maridi-Mundri-Juba route restore safe commercial transport for agricultural goods?
