@@ -1,50 +1,62 @@
 ## Ongoing storylines
 
-- **February 2027 General Elections & Legal Challenges**
-  - First seen: 2026-12-15
-  - Latest status (2026-12-15): The Supreme Court mandated that the National Elections Commission (NEC) respond by Thursday to a petition challenging the general election postponement to February 2027. SSOA announced it will not field a presidential candidate and released nine gubernatorial candidates (including Charles Joseph Wani for Central Equatoria). Presidential aspirant Aleu Garang withdrew citing credibility concerns.
-  - What to watch: NEC response to the Supreme Court deadline on Thursday and potential revisions to candidate nomination fees.
+### Greater Pibor violence and mass displacement
+- First seen: 2026-12-16
+- Latest status (2026-12-16): Armed youth from Jonglei State and White Army militiamen overran Gumuruk County, displacing over 35,000 civilians into surrounding bush areas without basic shelter. UNMISS called for an immediate halt to youth mobilization.
+- What to watch: Escalation across the Jonglei-GPAA corridor, food insecurity impacts heading into 2027, and UNMISS security response.
 
-- **Civil Service Wage Backlog and Disbursal**
-  - First seen: 2026-12-15
-  - Latest status (2026-12-15): Ministry of Finance began disbursing September 2026 salaries for civil servants, organized forces, and administrative areas, though multi-month wage backlogs persist across public sectors.
-  - What to watch: Completion of payments across all states and impact on public sector staff retention.
+### UK targeted sanctions on South Sudanese leaders
+- First seen: 2026-12-16
+- Latest status (2026-12-16): The UK imposed financial and travel sanctions on four South Sudanese figures—including Johnson Olony, Paul Nang Majok, and Oyet Nathaniel Pieri—for fueling violence and violating peace terms, while pledging £6.5M in humanitarian aid.
+- What to watch: Increased Western diplomatic and economic pressure on military and political leaders ahead of elections.
 
-- **Central Bank Oversight of Government Borrowing**
-  - First seen: 2026-12-15
-  - Latest status (2026-12-15): Bank of South Sudan Monetary Policy Committee established an internal committee to review and approve all proposed domestic government borrowing.
-  - What to watch: Enforcement of domestic debt limits and effects on credit-driven inflation.
+### February 2027 election preparations and opposition friction
+- First seen: 2026-12-16
+- Latest status (2026-12-16): The Communist Party of South Sudan announced a total election boycott citing civil liberty restrictions and insecurity. The Democratic Change Party (DCP) petitioned the National Elections Commission (NEC) to reduce candidate nomination fees. Caretaker authorities notified the UN that Abyei residents will vote in 2027 without affecting the area's unresolved final status.
+- What to watch: NEC response to nomination fee petitions, candidate participation levels, and diplomatic reactions regarding Abyei.
 
-- **Expanding Defense Ties with Russia**
-  - First seen: 2026-12-15
-  - Latest status (2026-12-15): Bilateral agreement signed in Juba to send South Sudanese military officers and senior personnel to Russia for advanced training.
-  - What to watch: Reaction from Western diplomatic partners pushing for domestic spending accountability.
+### Central Bank anti-inflation push
+- First seen: 2026-12-16
+- Latest status (2026-12-16): Bank of South Sudan Governor Dr. Addis Ababa Othow announced an official policy target to reduce national inflation down to 8 percent amid high food prices in markets like Gudele.
+- What to watch: Monetary tools deployed to mop up liquidity, commercial bank reserve requirement adjustments, and consumer price impact.
 
-- **US Diplomacy and Financial Accountability Scrutiny**
-  - First seen: 2026-12-15
-  - Latest status (2026-12-15): US Ambassador Michael J. Adler publicly questioned management of an estimated $25 billion in historical oil revenues while basic services remain donor-dependent, stating Washington will judge commitments by concrete action.
-  - What to watch: Diplomatic leverage regarding international humanitarian access and aid delivery.
+### Leer town residential demolitions
+- First seen: 2026-12-16
+- Latest status (2026-12-16): Authorities in Leer demolished over 20 homes in the Rekyuol neighborhood to clear demarcated road corridors, leaving families displaced without shelter after community relocation grace periods were turned down.
+- What to watch: Municipal urban master plan enforcement and transitional housing plans across urbanizing payams.
 
-- **Equatoria Transport Corridor Security**
-  - First seen: 2026-12-15
-  - Latest status (2026-12-15): Security forces deployed along the Maridi-Mundri-Juba highway in Western Equatoria State following recent road ambushes and abductions.
-  - What to watch: Security of agricultural trade transit into Juba markets.
+### Juba-Moscow diplomatic and military engagement
+- First seen: 2026-12-16
+- Latest status (2026-12-16): Following recent military training agreements, Russian representatives met with South Sudan's Caretaker Minister of Defense, with President Kiir's daughter reportedly assisting in managing relations.
+- What to watch: Scope of defense cooperation and South Sudan's diplomatic alignment between Russia and Western nations.
 
 ## Numbers log
 
-- $25 billion: Historical oil revenues questioned by US officials regarding public management (2026-12-15, Frontier Africa Reports / Sudans Post)
-- $5 million / NOK 55 million: Funding committed by Norway for food security and climate adaptation (2026-12-15, Sudans Post / Eye Radio)
-- 8.7 million: People facing severe hunger warnings heading into 2027 (2026-12-15, Sudans Post / Eye Radio)
-- September 2026: Civil service and organized forces salary month currently being disbursed (2026-12-15, Eye Radio)
+- 35,000+: Civilians displaced in Gumuruk County, Greater Pibor (2026-12-16, Eye Radio).
+- £6.5 million: Humanitarian aid pledged by the UK alongside sanctions (2026-12-16, DNE Africa).
+- 20+: Residential houses demolished in Rekyuol neighborhood, Leer town (2026-12-16, Sudans Post).
+- 8%: Target national inflation rate set by the Bank of South Sudan (2026-12-16, Eye Radio).
 
 ## Rumors log
 
-- Claim: SSOA faces internal conflict over its Central Equatoria gubernatorial nomination | Label: Likely baseless | Date: 2026-12-15 | Outcome: SSOA leadership formally endorsed Charles Joseph Wani, dismissing division claims.
-- Claim: Parties with multiple internal contenders (such as SPLM-IO) risk immediate disqualification by the electoral commission | Label: Unverified / Contested interpretation | Date: 2026-12-15 | Outcome: NEC clarified that internal party competition is an internal matter and does not disqualify eligible candidates.
-- Claim: High candidate nomination fees set by the NEC will systematically exclude independent and smaller party candidates | Label: Unverified / Pending administrative action | Date: 2026-12-15 | Outcome: NEC committed to reviewing fee structures, but formal lower revisions are not yet published.
+- High candidate nomination fees will completely shut out independent and small-party candidates.
+  - Label: Possibly true.
+  - Date: 2026-12-16.
+  - Outcome: The Democratic Change Party (DCP) formally petitioned the NEC; updated fee structures have not yet been published.
+
+- Voter registration in Abyei constitutes an official annexation of the territory by South Sudan.
+  - Label: Likely baseless.
+  - Date: 2026-12-16.
+  - Outcome: Caretaker officials explicitly briefed the UN that voter registration is to enable civic voting rights and carries no legal weight regarding sovereign status.
+
+- Demolition victims in Leer were given sufficient advance notice and alternative land allocations.
+  - Label: Unverified / Contested.
+  - Date: 2026-12-16.
+  - Outcome: Affected residents reported their requests for relocation grace periods were rejected by local administration officials.
 
 ## Open questions
 
-- How will the Supreme Court and NEC handle the legal deadline on Thursday regarding the general election postponement?
-- Will the Central Bank's internal committee successfully limit unbacked domestic spending and credit inflation?
-- Will security deployments along the Maridi-Mundri-Juba route restore safe commercial transport for agricultural goods?
+- What specific monetary instruments will the Bank of South Sudan use to reach its 8% inflation target?
+- Will the National Elections Commission agree to lower candidate nomination fees following DCP petitions?
+- How will Sudan and regional bodies react to South Sudan including Abyei residents in the February 2027 general elections?
+- Will security forces or UNMISS be able to halt White Army and Jonglei youth mobilization into Greater Pibor?
