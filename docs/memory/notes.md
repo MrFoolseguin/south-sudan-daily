@@ -1,62 +1,51 @@
 ## Ongoing storylines
 
-### Greater Pibor violence and mass displacement
-- First seen: 2026-12-16
-- Latest status (2026-12-16): Armed youth from Jonglei State and White Army militiamen overran Gumuruk County, displacing over 35,000 civilians into surrounding bush areas without basic shelter. UNMISS called for an immediate halt to youth mobilization.
-- What to watch: Escalation across the Jonglei-GPAA corridor, food insecurity impacts heading into 2027, and UNMISS security response.
+- **Gumuruk County Clashes (GPAA)**
+  - First seen: 2026-12-16
+  - Latest status (2026-12-16): Severe fighting erupted between government forces and armed youth in Gumuruk County, leaving at least 48 dead after youth briefly overran county headquarters before military re-entered. UNMISS condemned the violence.
+  - What to watch: Potential dry-season escalation along the Jonglei-Pibor corridor and dialogue efforts.
 
-### UK targeted sanctions on South Sudanese leaders
-- First seen: 2026-12-16
-- Latest status (2026-12-16): The UK imposed financial and travel sanctions on four South Sudanese figures—including Johnson Olony, Paul Nang Majok, and Oyet Nathaniel Pieri—for fueling violence and violating peace terms, while pledging £6.5M in humanitarian aid.
-- What to watch: Increased Western diplomatic and economic pressure on military and political leaders ahead of elections.
+- **2027 Election Candidate Nomination Fees**
+  - First seen: 2026-12-16
+  - Latest status (2026-12-16): The National Elections Commission (NEC) formally rejected petitions from political parties and independent candidates seeking to lower candidate nomination fees.
+  - What to watch: Whether smaller opposition parties form electoral alliances to pool financial resources ahead of candidate registration.
 
-### February 2027 election preparations and opposition friction
-- First seen: 2026-12-16
-- Latest status (2026-12-16): The Communist Party of South Sudan announced a total election boycott citing civil liberty restrictions and insecurity. The Democratic Change Party (DCP) petitioned the National Elections Commission (NEC) to reduce candidate nomination fees. Caretaker authorities notified the UN that Abyei residents will vote in 2027 without affecting the area's unresolved final status.
-- What to watch: NEC response to nomination fee petitions, candidate participation levels, and diplomatic reactions regarding Abyei.
+- **Response to UK Targeted Sanctions**
+  - First seen: 2026-12-16
+  - Latest status (2026-12-16): UK announced sanctions against four South Sudanese military and political figures. South Sudan's army command stated it will consult before responding, while Nathaniel Oyet’s SPLM-IO faction condemned the measures as baseless.
+  - What to watch: Official defense communique or potential operational realignments by South Sudanese forces.
 
-### Central Bank anti-inflation push
-- First seen: 2026-12-16
-- Latest status (2026-12-16): Bank of South Sudan Governor Dr. Addis Ababa Othow announced an official policy target to reduce national inflation down to 8 percent amid high food prices in markets like Gudele.
-- What to watch: Monetary tools deployed to mop up liquidity, commercial bank reserve requirement adjustments, and consumer price impact.
+- **Central Equatoria Peri-Urban Land Enforcement**
+  - First seen: 2026-12-16
+  - Latest status (2026-12-16): Juba County authorities arrested suspect Atorbi Chubie in Khor Romla, Rajaf Payam, implementing Caretaker Governor Augustino Jadalla Kamilo Wani's crackdown on illegal land dealers.
+  - What to watch: Recovery and return of unlawfully occupied plots to legitimate titleholders in Rajaf Payam.
 
-### Leer town residential demolitions
-- First seen: 2026-12-16
-- Latest status (2026-12-16): Authorities in Leer demolished over 20 homes in the Rekyuol neighborhood to clear demarcated road corridors, leaving families displaced without shelter after community relocation grace periods were turned down.
-- What to watch: Municipal urban master plan enforcement and transitional housing plans across urbanizing payams.
+- **Tonj East Civilian Disarmament Pact**
+  - First seen: 2026-12-16
+  - Latest status (2026-12-16): Leaders and traditional chiefs in Tonj East County, Warrap State, signed an agreement to disarm civilians carrying illegal firearms and surrender murder suspects within 72 hours.
+  - What to watch: Enforcement by traditional chiefs and impact on local revenge killings.
 
-### Juba-Moscow diplomatic and military engagement
-- First seen: 2026-12-16
-- Latest status (2026-12-16): Following recent military training agreements, Russian representatives met with South Sudan's Caretaker Minister of Defense, with President Kiir's daughter reportedly assisting in managing relations.
-- What to watch: Scope of defense cooperation and South Sudan's diplomatic alignment between Russia and Western nations.
+- **Abyei Electoral Participation**
+  - First seen: 2026-12-16
+  - Latest status (2026-12-16): South Sudanese government reaffirmed that Abyei residents maintain the right to vote in the 2027 general elections despite diplomatic objections from Sudan.
+  - What to watch: Diplomatic pushback from Khartoum regarding Abyei franchise rights.
 
 ## Numbers log
 
-- 35,000+: Civilians displaced in Gumuruk County, Greater Pibor (2026-12-16, Eye Radio).
-- £6.5 million: Humanitarian aid pledged by the UK alongside sanctions (2026-12-16, DNE Africa).
-- 20+: Residential houses demolished in Rekyuol neighborhood, Leer town (2026-12-16, Sudans Post).
-- 8%: Target national inflation rate set by the Bank of South Sudan (2026-12-16, Eye Radio).
+- **$5 million**: Norway additional grant for food security and climate resilience (2026-12-16, Norgesportalen)
+- **$25 billion**: Total historical oil revenues estimated for South Sudan cited in scrutiny reporting (2026-12-16, energynews.pro / Frontier Africa Reports)
+- **48 dead**: Casualties recovered following clashes in Gumuruk County, GPAA (2026-12-16, Eye Radio)
+- **72 hours**: Mandatory timeframe set for traditional chiefs in Tonj East to hand over murder suspects to law enforcement (2026-12-16, Sudans Post)
 
 ## Rumors log
 
-- High candidate nomination fees will completely shut out independent and small-party candidates.
-  - Label: Possibly true.
-  - Date: 2026-12-16.
-  - Outcome: The Democratic Change Party (DCP) formally petitioned the NEC; updated fee structures have not yet been published.
-
-- Voter registration in Abyei constitutes an official annexation of the territory by South Sudan.
-  - Label: Likely baseless.
-  - Date: 2026-12-16.
-  - Outcome: Caretaker officials explicitly briefed the UN that voter registration is to enable civic voting rights and carries no legal weight regarding sovereign status.
-
-- Demolition victims in Leer were given sufficient advance notice and alternative land allocations.
-  - Label: Unverified / Contested.
-  - Date: 2026-12-16.
-  - Outcome: Affected residents reported their requests for relocation grace periods were rejected by local administration officials.
+- **Claim**: High NEC nomination fees are designed deliberately to block independent candidates. | **Label**: Possibly true | **Date**: 2026-12-16 | **Outcome**: NEC officially rejected fee reduction petitions despite opposition pushback.
+- **Claim**: UK sanctions will lead to immediate military counter-measures or troop realignments. | **Label**: Unverified | **Date**: 2026-12-16 | **Outcome**: Military leadership stated it will consult internally before issuing a formal response.
+- **Claim**: Girl-child compensation in legal disputes has been formally outlawed nationwide. | **Label**: Likely baseless | **Date**: 2026-12-16 | **Outcome**: Budi County leaders held public discussions against blood-feud girl compensation, but no national statute exists.
 
 ## Open questions
 
-- What specific monetary instruments will the Bank of South Sudan use to reach its 8% inflation target?
-- Will the National Elections Commission agree to lower candidate nomination fees following DCP petitions?
-- How will Sudan and regional bodies react to South Sudan including Abyei residents in the February 2027 general elections?
-- Will security forces or UNMISS be able to halt White Army and Jonglei youth mobilization into Greater Pibor?
+- Will smaller political parties form alliances to overcome the NEC's high nomination fee barriers for the 2027 elections?
+- What formal response or operational changes will the army command announce regarding UK sanctions?
+- Will the localized disarmament agreement in Tonj East successfully curb revenge killings?
+- How effectively will Central Equatoria state authorities restore illegally seized plots in Rajaf Payam to original titleholders?
