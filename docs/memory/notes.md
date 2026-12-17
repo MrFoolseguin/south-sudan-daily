@@ -1,51 +1,49 @@
 ## Ongoing storylines
 
-- **Gumuruk County Clashes (GPAA)**
-  - First seen: 2026-12-16
-  - Latest status (2026-12-16): Severe fighting erupted between government forces and armed youth in Gumuruk County, leaving at least 48 dead after youth briefly overran county headquarters before military re-entered. UNMISS condemned the violence.
-  - What to watch: Potential dry-season escalation along the Jonglei-Pibor corridor and dialogue efforts.
+### 2027 Presidential Election Preparations & Grassroots Payroll Stress
+- **First seen:** 2026-12-17
+- **Latest status (2026-12-17):** President Salva Kiir Mayardit officially submitted his nomination papers to the National Elections Commission (NEC). However, NEC voter registration staff in Aweil (Northern Bahr el Ghazal) report receiving only one week of wages out of three owed.
+- **What to watch:** NEC operational cash flow, field worker morale, and logistical readiness ahead of the February 2027 elections.
 
-- **2027 Election Candidate Nomination Fees**
-  - First seen: 2026-12-16
-  - Latest status (2026-12-16): The National Elections Commission (NEC) formally rejected petitions from political parties and independent candidates seeking to lower candidate nomination fees.
-  - What to watch: Whether smaller opposition parties form electoral alliances to pool financial resources ahead of candidate registration.
+### Escalating Civilian Violence and Regional Insecurity
+- **First seen:** 2026-12-17
+- **Latest status (2026-12-17):** UNMISS reported 515 civilian deaths from conflict violence in Q3 2026 (a 37% increase from Q2) and called for urgent de-escalation in Jonglei and Greater Pibor. In Western Equatoria, the Nagero-Tambura road was closed following an ambush on security forces.
+- **What to watch:** Potential de-escalation in Jonglei/Pibor and security along agricultural supply corridors.
 
-- **Response to UK Targeted Sanctions**
-  - First seen: 2026-12-16
-  - Latest status (2026-12-16): UK announced sanctions against four South Sudanese military and political figures. South Sudan's army command stated it will consult before responding, while Nathaniel Oyet’s SPLM-IO faction condemned the measures as baseless.
-  - What to watch: Official defense communique or potential operational realignments by South Sudanese forces.
+### International Diplomatic Pressure and Sanctions
+- **First seen:** 2026-12-17
+- **Latest status (2026-12-17):** The U.S. Embassy in Juba suspended routine visa services. The U.S. imposed sanctions on South Sudan's Vice President and figures linked to the historical deaths of activists Dong Samuel and Aggrey Idri, while the UK sanctioned four South Sudanese figures.
+- **What to watch:** Transitional government diplomatic response and potential further sanctions.
 
-- **Central Equatoria Peri-Urban Land Enforcement**
-  - First seen: 2026-12-16
-  - Latest status (2026-12-16): Juba County authorities arrested suspect Atorbi Chubie in Khor Romla, Rajaf Payam, implementing Caretaker Governor Augustino Jadalla Kamilo Wani's crackdown on illegal land dealers.
-  - What to watch: Recovery and return of unlawfully occupied plots to legitimate titleholders in Rajaf Payam.
+### SSOA and NDM Opposition Coalition Dispute
+- **First seen:** 2026-12-17
+- **Latest status (2026-12-17):** The SSOA, led by Vice President Hussein Abdelbagi Akol, rejected a Political Parties Council ruling reinstating Dr. Lam Akol Ajawin as NDM chairman, insisting Mahjoub Biel Turuk remains the legitimate leader.
+- **What to watch:** Cohesion of opposition blocs within the Transitional National Legislative Assembly ahead of elections.
 
-- **Tonj East Civilian Disarmament Pact**
-  - First seen: 2026-12-16
-  - Latest status (2026-12-16): Leaders and traditional chiefs in Tonj East County, Warrap State, signed an agreement to disarm civilians carrying illegal firearms and surrender murder suspects within 72 hours.
-  - What to watch: Enforcement by traditional chiefs and impact on local revenge killings.
-
-- **Abyei Electoral Participation**
-  - First seen: 2026-12-16
-  - Latest status (2026-12-16): South Sudanese government reaffirmed that Abyei residents maintain the right to vote in the 2027 general elections despite diplomatic objections from Sudan.
-  - What to watch: Diplomatic pushback from Khartoum regarding Abyei franchise rights.
+### Cross-Border Trade & Seasonal Migration Agreements
+- **First seen:** 2026-12-17
+- **Latest status (2026-12-17):** The primary Elegu border crossing with Uganda reopened to commercial traffic. In Abyei, Ngok Dinka and Misseriya leaders recommitted to peaceful coexistence for the 2026–2027 cattle migration season.
+- **What to watch:** Seasonal cattle movement stability and freight flow along the South Sudan-Uganda trade corridor.
 
 ## Numbers log
-
-- **$5 million**: Norway additional grant for food security and climate resilience (2026-12-16, Norgesportalen)
-- **$25 billion**: Total historical oil revenues estimated for South Sudan cited in scrutiny reporting (2026-12-16, energynews.pro / Frontier Africa Reports)
-- **48 dead**: Casualties recovered following clashes in Gumuruk County, GPAA (2026-12-16, Eye Radio)
-- **72 hours**: Mandatory timeframe set for traditional chiefs in Tonj East to hand over murder suspects to law enforcement (2026-12-16, Sudans Post)
+- **515 civilian deaths:** Conflict-related fatalities documented between July and September 2026 (2026-12-17, UNMISS).
+- **37% increase:** Quarter-over-quarter rise in civilian fatalities in Q3 2026 compared to Q2 (2026-12-17, UNMISS).
+- **1 of 3 weeks paid:** Wages disbursed to voter registration staff in Aweil, Northern Bahr el Ghazal (2026-12-17, Sudans Post).
+- **£2 million ($2.55 million):** Funding committed by the UK for Ebola preparedness via the National Public Health Institute (2026-12-17, Sudans Post / GOV.UK).
+- **2 thermal scanners:** Equipment delivered to Juba International Airport by IOM for health screening (2026-12-17, Sudans Post).
 
 ## Rumors log
-
-- **Claim**: High NEC nomination fees are designed deliberately to block independent candidates. | **Label**: Possibly true | **Date**: 2026-12-16 | **Outcome**: NEC officially rejected fee reduction petitions despite opposition pushback.
-- **Claim**: UK sanctions will lead to immediate military counter-measures or troop realignments. | **Label**: Unverified | **Date**: 2026-12-16 | **Outcome**: Military leadership stated it will consult internally before issuing a formal response.
-- **Claim**: Girl-child compensation in legal disputes has been formally outlawed nationwide. | **Label**: Likely baseless | **Date**: 2026-12-16 | **Outcome**: Budi County leaders held public discussions against blood-feud girl compensation, but no national statute exists.
+- **Claim:** National Salvation Front (NAS) rebels under Gen. Thomas Cirillo Swaka are occupying Gondokoro Island to launch attacks on surrounding areas.
+  - **Label:** Unverified / Denied by local leaders.
+  - **Date:** 2026-12-17
+  - **Outcome:** Traditional chiefs and youth in Gondokoro Payam issued a written denial; no independent military verification released.
+- **Claim:** The leadership dispute within the National Democratic Movement (NDM) was legally resolved by the Political Parties Council.
+  - **Label:** Contested.
+  - **Date:** 2026-12-17
+  - **Outcome:** The SSOA coalition publicly rejected the PPC decision reinstating Lam Akol.
 
 ## Open questions
-
-- Will smaller political parties form alliances to overcome the NEC's high nomination fee barriers for the 2027 elections?
-- What formal response or operational changes will the army command announce regarding UK sanctions?
-- Will the localized disarmament agreement in Tonj East successfully curb revenge killings?
-- How effectively will Central Equatoria state authorities restore illegally seized plots in Rajaf Payam to original titleholders?
+- Will NEC field workers receive full wage arrears before election registration activities scale up further?
+- How will the U.S. visa suspension and sanctions targeting senior political leadership impact transitional government diplomacy and election observation?
+- Will de-escalation efforts succeed in reducing localized civilian violence in Jonglei and Greater Pibor?
+- What specific priority sectors and investment terms will be included in the draft 2026–2036 National Development Plan framework?
