@@ -1,49 +1,44 @@
 ## Ongoing storylines
 
-### 2027 Presidential Election Preparations & Grassroots Payroll Stress
-- **First seen:** 2026-12-17
-- **Latest status (2026-12-17):** President Salva Kiir Mayardit officially submitted his nomination papers to the National Elections Commission (NEC). However, NEC voter registration staff in Aweil (Northern Bahr el Ghazal) report receiving only one week of wages out of three owed.
-- **What to watch:** NEC operational cash flow, field worker morale, and logistical readiness ahead of the February 2027 elections.
+### Electoral Mechanics and Field Staff Payroll Stress
+- **First seen:** 2026-12-18
+- **Latest status (2026-12-18):** Registration staff across three constituencies in Bor County, Jonglei State, threatened to withhold voter materials over unpaid wages, following similar wage delays in Northern Bahr el Ghazal. Simultaneously, independent candidates petitioned the NEC for a 90% reduction in nomination fees.
+- **What to watch:** Payment resolution prior to voter exhibition; NEC response to fee petitions; potential delays to the planned February 2027 general elections.
 
-### Escalating Civilian Violence and Regional Insecurity
-- **First seen:** 2026-12-17
-- **Latest status (2026-12-17):** UNMISS reported 515 civilian deaths from conflict violence in Q3 2026 (a 37% increase from Q2) and called for urgent de-escalation in Jonglei and Greater Pibor. In Western Equatoria, the Nagero-Tambura road was closed following an ambush on security forces.
-- **What to watch:** Potential de-escalation in Jonglei/Pibor and security along agricultural supply corridors.
+### International Travel Restrictions and Visa Suspensions
+- **First seen:** 2026-12-18
+- **Latest status (2026-12-18):** Canada suspended previously approved visas and residence permits for residents and passport holders of South Sudan, DRC, and Uganda, expanding international travel constraints following earlier U.S. embassy visa service suspensions.
+- **What to watch:** Further diplomatic travel policy changes and potential response from South Sudanese authorities.
 
-### International Diplomatic Pressure and Sanctions
-- **First seen:** 2026-12-17
-- **Latest status (2026-12-17):** The U.S. Embassy in Juba suspended routine visa services. The U.S. imposed sanctions on South Sudan's Vice President and figures linked to the historical deaths of activists Dong Samuel and Aggrey Idri, while the UK sanctioned four South Sudanese figures.
-- **What to watch:** Transitional government diplomatic response and potential further sanctions.
+### Ibba County Departure Order for Ambororo Pastoralists
+- **First seen:** 2026-12-18
+- **Latest status (2026-12-18):** Authorities in Ibba County, Western Equatoria State, ordered Ambororo pastoralists to leave the area by January 15, 2027, citing persistent security tensions with local farming communities.
+- **What to watch:** Pastoralist compliance ahead of the mid-January deadline and potential impacts on local transit corridors.
 
-### SSOA and NDM Opposition Coalition Dispute
-- **First seen:** 2026-12-17
-- **Latest status (2026-12-17):** The SSOA, led by Vice President Hussein Abdelbagi Akol, rejected a Political Parties Council ruling reinstating Dr. Lam Akol Ajawin as NDM chairman, insisting Mahjoub Biel Turuk remains the legitimate leader.
-- **What to watch:** Cohesion of opposition blocs within the Transitional National Legislative Assembly ahead of elections.
+### Special Court Proceedings on SPLM-IO Figures
+- **First seen:** 2026-12-18
+- **Latest status (2026-12-18):** At the 137th session of the Special Court in Juba, former First Vice President Riek Machar challenged trying low-level generator and radio operators alongside senior SPLM-IO leaders and detailed early detention conditions.
+- **What to watch:** Court rulings on low-level defendants and further testimonies regarding detention conditions.
 
-### Cross-Border Trade & Seasonal Migration Agreements
-- **First seen:** 2026-12-17
-- **Latest status (2026-12-17):** The primary Elegu border crossing with Uganda reopened to commercial traffic. In Abyei, Ngok Dinka and Misseriya leaders recommitted to peaceful coexistence for the 2026–2027 cattle migration season.
-- **What to watch:** Seasonal cattle movement stability and freight flow along the South Sudan-Uganda trade corridor.
+### Central Equatoria Private School Compliance Crackdown
+- **First seen:** 2026-12-18
+- **Latest status (2026-12-18):** The Central Equatoria State Ministry of General Education issued a two-day ultimatum for non-compliant private schools in Juba to prove standard compliance or face immediate closure.
+- **What to watch:** Enforcement actions and potential private school closures in Juba following the deadline.
 
 ## Numbers log
-- **515 civilian deaths:** Conflict-related fatalities documented between July and September 2026 (2026-12-17, UNMISS).
-- **37% increase:** Quarter-over-quarter rise in civilian fatalities in Q3 2026 compared to Q2 (2026-12-17, UNMISS).
-- **1 of 3 weeks paid:** Wages disbursed to voter registration staff in Aweil, Northern Bahr el Ghazal (2026-12-17, Sudans Post).
-- **£2 million ($2.55 million):** Funding committed by the UK for Ebola preparedness via the National Public Health Institute (2026-12-17, Sudans Post / GOV.UK).
-- **2 thermal scanners:** Equipment delivered to Juba International Airport by IOM for health screening (2026-12-17, Sudans Post).
+- **2026-12-18:** $8.2 million (NOK 80 million) – Humanitarian funding committed by Norway to WFP for emergency food support targeting over 200,000 people (Source: Eye Radio).
+- **2026-12-18:** $1.9 billion – UN 2027 humanitarian appeal launched for South Sudan (Source: UN News).
+- **2026-12-18:** $1.95 billion – Bilateral trade volume reported between China and South Sudan (Source: Radio Tamazuj).
+- **2026-12-18:** 90% – Fee reduction requested by independent candidates petitioning the National Elections Commission (Source: Sudans Post).
 
 ## Rumors log
-- **Claim:** National Salvation Front (NAS) rebels under Gen. Thomas Cirillo Swaka are occupying Gondokoro Island to launch attacks on surrounding areas.
-  - **Label:** Unverified / Denied by local leaders.
-  - **Date:** 2026-12-17
-  - **Outcome:** Traditional chiefs and youth in Gondokoro Payam issued a written denial; no independent military verification released.
-- **Claim:** The leadership dispute within the National Democratic Movement (NDM) was legally resolved by the Political Parties Council.
-  - **Label:** Contested.
-  - **Date:** 2026-12-17
-  - **Outcome:** The SSOA coalition publicly rejected the PPC decision reinstating Lam Akol.
+- **Claim:** Security personnel and institutional officers require voter registration cards for routine travel and salary distribution.
+- **Label:** Likely baseless / Misapplication of authority.
+- **Date:** 2026-12-18
+- **Outcome:** NEC Spokesperson Josephine clarified that voter cards are strictly for electoral participation and carry no legal validity for travel permits or wage processing.
 
 ## Open questions
-- Will NEC field workers receive full wage arrears before election registration activities scale up further?
-- How will the U.S. visa suspension and sanctions targeting senior political leadership impact transitional government diplomacy and election observation?
-- Will de-escalation efforts succeed in reducing localized civilian violence in Jonglei and Greater Pibor?
-- What specific priority sectors and investment terms will be included in the draft 2026–2036 National Development Plan framework?
+- Will the National Elections Commission lower nomination fees in response to the independent candidates' petition?
+- Will electoral registration staff in Bor and Northern Bahr el Ghazal receive back pay before registration timelines are disrupted?
+- How will Ambororo pastoralists comply with the January 15, 2027 departure deadline in Ibba County?
+- How many private schools in Juba will face shutdown after Central Equatoria State's compliance deadline expires?
