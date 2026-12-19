@@ -1,44 +1,50 @@
 ## Ongoing storylines
 
-### Electoral Mechanics and Field Staff Payroll Stress
-- **First seen:** 2026-12-18
-- **Latest status (2026-12-18):** Registration staff across three constituencies in Bor County, Jonglei State, threatened to withhold voter materials over unpaid wages, following similar wage delays in Northern Bahr el Ghazal. Simultaneously, independent candidates petitioned the NEC for a 90% reduction in nomination fees.
-- **What to watch:** Payment resolution prior to voter exhibition; NEC response to fee petitions; potential delays to the planned February 2027 general elections.
+### Special Court Trial of Political Figures & UPDF Presence
+* First seen: 2026-12-19
+* Latest status (2026-12-19): At the 137th session of the Special Court in Juba, Dr. Riek Machar challenged the legal basis of UPDF deployment under the 2018 peace agreement (R-ARCSS) and questioned charging low-level support staff alongside high-level political figures (Eye Radio, Sudans Post).
+* What to watch: Court rulings on UPDF legal status and decisions on charges against non-combatant support personnel.
 
-### International Travel Restrictions and Visa Suspensions
-- **First seen:** 2026-12-18
-- **Latest status (2026-12-18):** Canada suspended previously approved visas and residence permits for residents and passport holders of South Sudan, DRC, and Uganda, expanding international travel constraints following earlier U.S. embassy visa service suspensions.
-- **What to watch:** Further diplomatic travel policy changes and potential response from South Sudanese authorities.
+### February 2027 General Elections & Armed Opposition
+* First seen: 2026-12-19
+* Latest status (2026-12-19): A new rebel group, the People’s Revolution Movement and Army (PRM/A), formed in Jonglei State and called for an election-day uprising on Feb 11, 2027. SPLM MP John Agany publicly warned the ruling party against assuming a guaranteed parliamentary majority (Sudans Post, Eye Radio).
+* What to watch: Security responses in Jonglei State and political preparations ahead of the 2027 polls.
 
-### Ibba County Departure Order for Ambororo Pastoralists
-- **First seen:** 2026-12-18
-- **Latest status (2026-12-18):** Authorities in Ibba County, Western Equatoria State, ordered Ambororo pastoralists to leave the area by January 15, 2027, citing persistent security tensions with local farming communities.
-- **What to watch:** Pastoralist compliance ahead of the mid-January deadline and potential impacts on local transit corridors.
+### Festive Season Security Protocols
+* First seen: 2026-12-19
+* Latest status (2026-12-19): Interior Minister Rizik Zakaria Hassan activated nationwide high-alert protocols for security agencies across Juba and regional towns through Christmas and New Year (Eye Radio).
+* What to watch: Increased checkpoints along urban centers and primary commercial supply routes.
 
-### Special Court Proceedings on SPLM-IO Figures
-- **First seen:** 2026-12-18
-- **Latest status (2026-12-18):** At the 137th session of the Special Court in Juba, former First Vice President Riek Machar challenged trying low-level generator and radio operators alongside senior SPLM-IO leaders and detailed early detention conditions.
-- **What to watch:** Court rulings on low-level defendants and further testimonies regarding detention conditions.
+### NAS Response to UK Sanctions
+* First seen: 2026-12-19
+* Latest status (2026-12-19): The National Salvation Front (NAS) announced it is mobilizing legal and diplomatic teams to challenge UK sanctions imposed on Gen. Thomas Cirillo Swaka (Sudans Post).
+* What to watch: Diplomatic challenges or formal legal filings by NAS teams.
 
-### Central Equatoria Private School Compliance Crackdown
-- **First seen:** 2026-12-18
-- **Latest status (2026-12-18):** The Central Equatoria State Ministry of General Education issued a two-day ultimatum for non-compliant private schools in Juba to prove standard compliance or face immediate closure.
-- **What to watch:** Enforcement actions and potential private school closures in Juba following the deadline.
+### Border Insecurity and Regional Conflict
+* First seen: 2026-12-19
+* Latest status (2026-12-19): A drone strike in a disputed border area between Sudan and South Sudan resulted in at least 153 fatalities, while G7 nations flagged concerns over troop movements near the Sudan-Ethiopia border (GhanaWeb, Arab News).
+* What to watch: Security impact along border communities and potential cross-border escalation.
 
 ## Numbers log
-- **2026-12-18:** $8.2 million (NOK 80 million) – Humanitarian funding committed by Norway to WFP for emergency food support targeting over 200,000 people (Source: Eye Radio).
-- **2026-12-18:** $1.9 billion – UN 2027 humanitarian appeal launched for South Sudan (Source: UN News).
-- **2026-12-18:** $1.95 billion – Bilateral trade volume reported between China and South Sudan (Source: Radio Tamazuj).
-- **2026-12-18:** 90% – Fee reduction requested by independent candidates petitioning the National Elections Commission (Source: Sudans Post).
+
+* 2026-12-19: XAF/SSP exchange rate listed at 0.2123 (Source: Exchange Rates UK).
+* 2026-12-19: Bilateral trade between China and South Sudan reached $1.95 billion, a ninefold increase (Source: Radio Tamazuj).
+* 2026-12-19: 600 women across 25 associations in Twic County, Warrap State received micro-capital grants (Source: Sudans Post).
+* 2026-12-19: 1,225 entrepreneurs completed business management training with Inkomoko (Source: Eye Radio).
+* 2026-12-19: 16 people killed in violent clashes over gold mining sites in Lopua (Source: Centre for Information Resilience).
+* 2026-12-19: At least 153 killed in a drone strike in a disputed Sudan-South Sudan border zone (Source: GhanaWeb).
 
 ## Rumors log
-- **Claim:** Security personnel and institutional officers require voter registration cards for routine travel and salary distribution.
-- **Label:** Likely baseless / Misapplication of authority.
-- **Date:** 2026-12-18
-- **Outcome:** NEC Spokesperson Josephine clarified that voter cards are strictly for electoral participation and carry no legal validity for travel permits or wage processing.
+
+### East African Community (EAC) Suspension
+* Claim: Online reports claim South Sudan has been suspended from the EAC over unpaid membership arrears.
+* Label: Unverified / Likely premature.
+* Date: 2026-12-19.
+* Outcome: EALA MP Kim Gai clarified no official communication or decision on suspension has been issued by the EAC, though financial arrears remain unresolved (Eye Radio).
 
 ## Open questions
-- Will the National Elections Commission lower nomination fees in response to the independent candidates' petition?
-- Will electoral registration staff in Bor and Northern Bahr el Ghazal receive back pay before registration timelines are disrupted?
-- How will Ambororo pastoralists comply with the January 15, 2027 departure deadline in Ibba County?
-- How many private schools in Juba will face shutdown after Central Equatoria State's compliance deadline expires?
+
+* How will the Special Court respond to Dr. Riek Machar's challenges regarding UPDF troop legality and the trial of support staff?
+* What security measures will be deployed in Jonglei State to counter the newly announced PRM/A movement ahead of the 2027 elections?
+* Will the Ministry of Trade introduce concrete policy incentives to encourage investment in domestic light manufacturing?
+* When will the U.S. Embassy in Juba resume routine visa processing services?
