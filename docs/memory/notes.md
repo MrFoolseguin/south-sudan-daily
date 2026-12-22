@@ -1,40 +1,55 @@
 ## Ongoing storylines
 
-* **NEC Elections & Nomination Deadlines** (First seen: 2026-12-21)
-  * Latest status (2026-12-21): The National Elections Commission extended the nomination deadline to December 24, 2026. CEPO warned that steep nomination fees are excluding women and independent voices from the February 2027 election.
-  * What to watch: Final candidate submissions by December 24 and potential candidate fee adjustments.
-* **Jonglei Famine Warning & Food Insecurity** (First seen: 2026-12-21)
-  * Latest status (2026-12-21): UN agencies projected famine in three Jonglei counties by March 2027, with 8.7 million people nationwide expected to experience severe food insecurity by July 2027.
-  * What to watch: Relief operations and aid distribution over the next six months.
-* **Tensions Over NGO & Foreign Aid Regulations** (First seen: 2026-12-21)
-  * Latest status (2026-12-21): Western donors and the EU issued a formal rebuke of Humanitarian Affairs Minister Peter Mayen Majongdit’s order for NGO re-registration. The US Ambassador warned that Ministry of Labour fees violate bilateral agreements and risk Ebola response efforts.
-  * What to watch: Government response to donor pressure and impact on humanitarian operations.
-* **Ambororo Herder Eviction Notice in Magwi** (First seen: 2026-12-21)
-  * Latest status (2026-12-21): Local leaders in Magwi County ordered Ambororo herders to leave by December 22 over safety and cattle raiding fears following their December 17 arrival.
-  * What to watch: Pastoralist compliance by the December 22 deadline and potential local conflict.
-* **Boma-Badingilo World Heritage Site Oil Exploration Threat** (First seen: 2026-12-21)
-  * Latest status (2026-12-21): Government officials and UNESCO opened talks regarding environmental risks posed by potential oil exploration within the protected migratory landscape.
-  * What to watch: Government regulatory enforcement or restrictions on petroleum activities near the site.
-* **Ruweng 3% Oil Revenue Dispute** (First seen: 2026-12-21)
-  * Latest status (2026-12-21): Community leaders publicly demanded the release of their 3% oil revenue share, claiming it has been unpaid for three years.
-  * What to watch: Ministry of Finance and petroleum operator response to local financial demands.
+### Elections Timetable & Legal Challenges
+* **First seen:** 2026-12-22
+* **Latest status (2026-12-22):** General elections passed on Dec 22 without voting taking place. The Supreme Court rejected state preliminary objections, permitting a constitutional petition by the National Alliance of Political Parties challenging the election timetable to move forward, even as the National Elections Commission insists deadlines will not be extended.
+* **What to watch:** Supreme Court proceedings and whether judicial decisions force the NEC to revise nomination procedures or timelines.
+
+### Juba Healthcare & Infrastructure Crisis
+* **First seen:** 2026-12-22
+* **Latest status (2026-12-22):** Public health staff at Gudele Hospital launched a strike over unpaid wages, while a 48-hour power blackout at Juba Teaching Hospital caused two patient deaths.
+* **What to watch:** Government resolution of salary arrears and public sector infrastructure funding.
+
+### Jonglei State Famine Response
+* **First seen:** 2026-12-22
+* **Latest status (2026-12-22):** UN Humanitarian Coordinator allocated $5 million in emergency funds to avert projected famine across three counties in Jonglei State following drought and local conflict.
+* **What to watch:** Distribution of emergency aid and humanitarian outcomes over coming months.
+
+### Voluntary Repatriation from Egypt
+* **First seen:** 2026-12-22
+* **Latest status (2026-12-22):** The first group of 167 South Sudanese citizens arrived in Juba under a government-led voluntary return program targeting 20,000 citizens in Egypt.
+* **What to watch:** Additional returnee flights and reintegration support in South Sudan.
+
+### Nadapal Border Commercial Infrastructure
+* **First seen:** 2026-12-22
+* **Latest status (2026-12-22):** Eastern Equatoria State allocated 1.5 square kilometers of land at the Nadapal border crossing to the South Sudan Revenue Authority for dry port construction.
+* **What to watch:** Development of trade settlement facilities and integration with the East African Payment System.
+
+### Warrap State Local Security & Inter-Section Violence
+* **First seen:** 2026-12-22
+* **Latest status (2026-12-22):** Tonj North County Caretaker Commissioner Agany Lok Agany was injured while intervening in renewed fighting between the Konggor and Juer sections.
+* **What to watch:** State interventions, rural disarmament efforts, and local peace initiatives.
 
 ## Numbers log
 
-* **$800 million**: South Sudan's annual spending on food imports (2026-12-21, Eye Radio / UN expert).
-* **8.7 million**: Projected population facing severe food insecurity by July 2027 (2026-12-21, Sudans Post / Eye Radio).
-* **49%**: Sudan's November 2026 inflation rate (2026-12-21, DNE Africa / Sudan Tribune).
-* **3%**: Local oil revenue allocation claimed missing for 3 years by Ruweng leaders (2026-12-21, Eye Radio).
+* **2026-12-22:** $5 million allocated by UN emergency fund to avert famine in Jonglei State (Source: Sudans Post).
+* **2026-12-22:** 167 returnees in the first batch returning from Egypt, out of a 20,000 target (Source: Eye Radio, Sudans Post).
+* **2026-12-22:** 1.5 square kilometers of land allocated at Nadapal for SSRA dry port (Source: Sudans Post, Eye Radio).
+* **2026-12-22:** 48-hour blackout at Juba Teaching Hospital, resulting in 2 patient deaths (Source: Sudans Post).
 
 ## Rumors log
 
-* **Claim**: SPLA-IO forces wearing Sudanese Army uniforms | **Label**: Likely baseless | **Date**: 2026-12-21 | **Outcome**: Denied by SPLA-IO leadership as propaganda; no independent visual evidence provided.
-* **Claim**: President Kiir and Riek Machar to publicly reconcile ("eat and laugh together") before elections | **Label**: Unverified | **Date**: 2026-12-21 | **Outcome**: Campaign claim by independent candidate Tijwok Agwet; no formal reconciliation process observed.
-* **Claim**: Ruweng State's 3% oil revenue allocation has been withheld for three years | **Label**: Possibly true | **Date**: 2026-12-21 | **Outcome**: Publicly demanded by community leaders; aligns with wider oil revenue transparency issues.
+* **Claim:** All residents across the five counties of Northern Bahr el Ghazal belong to the ruling SPLM party.
+  * **Label:** Unverified (Political rhetoric).
+  * **Date:** 2026-12-22.
+  * **Outcome:** Unresolved. Independent candidate David Lawrence Lual Lual Akuei publicly withdrew in Aweil due to restrictive nomination deadlines, pointing to ongoing political friction.
+* **Claim:** Disagreements within the SPLM have completely halted primary candidate selections in Unity State.
+  * **Label:** Possibly true.
+  * **Date:** 2026-12-22.
+  * **Outcome:** Confirmed by NEC spokesperson that SPLM primaries in Unity State are stalled due to internal endorsement disputes.
 
 ## Open questions
 
-* Will the NEC modify nomination fees following criticisms over political exclusion before the February 2027 vote?
-* Will the Ministry of Humanitarian Affairs revise its re-registration demands after Western donor resistance?
-* Will pastoralist groups clear out of Magwi County prior to the December 22 deadline without conflict?
-* How will the government balance petroleum exploitation against conservation obligations in the Boma-Badingilo landscape?
+* Will the Supreme Court constitutional lawsuit force the National Elections Commission to adjust election timetables or candidate nomination procedures?
+* How will South Sudan's government address public sector wage delays and medical facility power outages given sharp U.S. criticism over state spending priorities?
+* Will emergency UN funding be sufficient to halt famine conditions across affected counties in Jonglei State?
