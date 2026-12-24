@@ -1,44 +1,43 @@
 ## Ongoing storylines
 
-### February 2027 General Elections & Electoral Preparations
-- **First seen:** 2026-12-23
-- **Latest status (2026-12-23):** President Salva Kiir waived candidate nomination fees following political party protests. The joint AU–IGAD–UN taskforce urged the government to include holdout groups in expanded dialogue and outlined five priority focus areas. Party fragmentation continued as Mahjoub Biel Turuk registered the National Democratic Movement Mainstream (NDMM) following a leadership dispute with Lam Akol.
-- **What to watch:** Resolution of disputes over electoral timelines, voter registration, security arrangements, and inclusion of holdout opposition groups.
+### 2027 General Elections Preparation & Disputes
+- **First seen:** 2026-12-24
+- **Latest status (2026-12-24):** President Kiir issued a directive waiving nomination fees for the 2027 elections, prompting independent candidates (including Tijwog Agwet) to demand immediate refunds for fees already paid. In Unity State, the SPLM Mayom County branch publicly rejected the party's nomination of Leer County Commissioner Stephen Taker Riak Dong for governor. Meanwhile, Western Equatoria Caretaker Governor Badagbu Daniel Rimbasa announced upcoming graduations of unified police and former SPLM/A-IO combatants for election security.
+- **What to watch:** NEC response to refund demands, SPLM internal candidate dispute resolution in Unity State, and unified forces graduation timelines.
 
-### Healthcare System Distress & Salary Arrears
-- **First seen:** 2026-12-23
-- **Latest status (2026-12-23):** Health workers at Yirol County Hospital in Lakes State launched a strike over nine months of unpaid incentives, while Bor Hospital reported severe drug shortages and staffing deficits. The Ministry of Health is preparing a proposal for President Kiir regarding power blackouts and patient deaths at Juba Teaching Hospital. University of Juba Vice Chancellor Prof. John Akec renewed a proposal for the university to take over management of Juba Teaching, Gudele, and Al-Sabah hospitals.
-- **What to watch:** Presidential response to the Ministry of Health proposal, resolution of incentive arrears, and potential university hospital management takeover.
+### Healthcare System Distress & Civil Service Arrears
+- **First seen:** 2026-12-24
+- **Latest status (2026-12-24):** Strikes over nine consecutive months of unpaid salaries and incentives expanded from Yirol County Hospital (Lakes State) to Mvolo County Hospital (Western Equatoria). Simultaneously, Juba Teaching Hospital issued an emergency public appeal after power generator failures caused two patient deaths in 48 hours.
+- **What to watch:** Government intervention on salary arrears and power grid support for national referral hospitals.
 
-### Jonglei Famine Risk & Humanitarian Crisis
-- **First seen:** 2026-12-23
-- **Latest status (2026-12-23):** International agencies escalated warnings that famine could strike three counties in Jonglei State by March 2027 due to access restrictions, severe drought, local conflict, and funding shortfalls, expanding on a prior $5 million emergency UN allocation.
-- **What to watch:** Relief access negotiations, international resource mobilization, and emergency interventions in Jonglei State.
+### Sudan-South Sudan Pipeline & Security Agreements
+- **First seen:** 2026-12-24
+- **Latest status (2026-12-24):** Presidential Security Adviser Tut Gatluak secured signed commitments in Khartoum to reactivate oil transport mechanisms, border security, trade, and 500 university scholarships, even as Sudan closed its border with Ethiopia due to cross-border drone strikes.
+- **What to watch:** Operational reactivation of the oil pipeline and stability of northern export channels.
 
-### Central Bank Digital Banking Transition & Economic Reforms
-- **First seen:** 2026-12-23
-- **Latest status (2026-12-23):** Bank of South Sudan Governor Addis Ababa Othow declared digital banking mandatory across the financial sector. Nilepet raised domestic fuel prices citing foreign exchange currency pressures. Technical arrangements are progressing to join the East African Payment System.
-- **What to watch:** Commercial and merchant adoption of digital payments, rural infrastructure hurdles, fuel price trends, and integration into the East African Payment System.
+### Nyamini Land Plot Freeze (Central Equatoria)
+- **First seen:** 2026-12-24
+- **Latest status (2026-12-24):** Caretaker Governor Augustino Jadalla Wani ordered an immediate halt to all land plot documentation in Nyamini due to ongoing ownership disputes.
+- **What to watch:** Verification and zoning reviews by the State Ministry of Housing, Land, and Public Utilities.
 
-### Regional Conflict Spillover and Bilateral Security/Trade
-- **First seen:** 2026-12-23
-- **Latest status (2026-12-23):** UNSC briefings warned that Sudan's conflict threatens wider regional spillover, though Sudan and South Sudan agreed to maintain security and technical cooperation on oil pipelines. Refugee arrivals continue in Renk and Aweil. South Sudan and Kenya held talks in Juba to remove non-tariff trade barriers, while Kenya was declared free of the Bundibugyo Ebola strain.
-- **What to watch:** Oil pipeline security, refugee management at border points, and removal of non-tariff trade barriers with Kenya.
+### Censorship of Political Commentary
+- **First seen:** 2026-12-24
+- **Latest status (2026-12-24):** The Ministry of Culture officially banned a song by musician Malek Adut that criticized President Kiir and his daughter.
+- **What to watch:** Formal enforcement of the ban and state actions against artistic expression ahead of elections.
 
 ## Numbers log
-- **9 months:** Duration of unpaid incentive arrears for Yirol County Hospital health workers (2026-12-23, Sudans Post).
-- **$5 million:** UN emergency allocation for South Sudan humanitarian response (2026-12-23, Eye Radio / UN News).
-- **42 days:** Period completed by Kenya without new Ebola cases before being declared free of the Bundibugyo strain (2026-12-23, Eye Radio / BBC Africa).
+- **$20 million:** Amount to be auctioned by the Bank of South Sudan to commercial banks on Monday (2026-12-24, Eye Radio).
+- **9 months:** Period of unpaid salary and incentive arrears for striking public healthcare staff in Lakes State and Western Equatoria (2026-12-24, Sudans Post / Eye Radio).
+- **2 deaths:** Patient casualties at Juba Teaching Hospital caused by generator blackouts within 48 hours (2026-12-24, Sudans Post).
+- **500:** University scholarships for South Sudanese students agreed upon in Sudan bilateral talks (2026-12-24, Eye Radio / Sudan Tribune).
+- **265 kilometers:** Length of Sudan-Ethiopia border stretch closed by Sudan (2026-12-24, Ahram Online / NewsCord).
 
 ## Rumors log
-- **Claim:** Projected famine in South Sudan is directly caused by foreign policy shifts and aid cuts led by U.S. political figures.
-  - **Label:** Unverified / Contested attribution
-  - **Date:** 2026-12-23
-  - **Outcome:** Reports indicate immediate drivers of famine conditions in Jonglei are ongoing local armed conflict, bureaucratic access restrictions, dry-season drought, and local economic collapse. Local church leaders have avoided partisan framing, focusing on political forgiveness and emergency aid.
+- **Alleged Fake Ebola Announcement to Delay Elections:** Claim that Caretaker Health Minister Dak Duop Bichiok planned to announce a false Ebola case to trigger an emergency and delay the 2027 elections. | **Label:** Likely baseless. | **Date:** 2026-12-24. | **Outcome:** Minister Bichiok issued a formal denial; no clinical data supports Ebola presence (Sudans Post).
+- **Detention of Music Producers Linked to Banned Song:** Claim that security personnel arrested producers and promoters of Malek Adut’s banned song. | **Label:** Unverified. | **Date:** 2026-12-24. | **Outcome:** Song ban confirmed by Ministry of Culture, but no arrests confirmed by police or human rights groups (Sudans Post).
 
 ## Open questions
-- Will the South Sudanese government expand political dialogue to include holdout opposition groups ahead of the February 2027 elections?
-- How will state and national authorities resolve the nine-month incentive arrears causing strikes at Yirol County Hospital?
-- Will President Kiir approve government intervention or University of Juba management takeover for Juba Teaching Hospital to fix generator and power failures?
-- Can the Central Bank's mandatory digital banking directive overcome limited network coverage and banking infrastructure in rural regions?
-- Will emergency humanitarian funding and access improvements materialize in time to prevent famine in Jonglei State by March 2027?
+- Will the National Elections Commission process refunds for presidential candidates who paid nomination fees prior to President Kiir's waiver?
+- Will the Central Bank's $20 million forex auction stabilize local currency liquidity or reduce retail fuel prices at Nilepet stations?
+- How will the SPLM national leadership respond to Mayom County's rejection of Stephen Taker Riak Dong's nomination in Unity State?
+- Will government intervention resolve the nine-month civil service pay arrears driving public hospital strikes?
