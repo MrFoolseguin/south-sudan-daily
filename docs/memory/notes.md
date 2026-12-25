@@ -1,43 +1,75 @@
 ## Ongoing storylines
 
-### 2027 General Elections Preparation & Disputes
+### Unity State SPLM Gubernatorial Nomination Friction
 - **First seen:** 2026-12-24
-- **Latest status (2026-12-24):** President Kiir issued a directive waiving nomination fees for the 2027 elections, prompting independent candidates (including Tijwog Agwet) to demand immediate refunds for fees already paid. In Unity State, the SPLM Mayom County branch publicly rejected the party's nomination of Leer County Commissioner Stephen Taker Riak Dong for governor. Meanwhile, Western Equatoria Caretaker Governor Badagbu Daniel Rimbasa announced upcoming graduations of unified police and former SPLM/A-IO combatants for election security.
-- **What to watch:** NEC response to refund demands, SPLM internal candidate dispute resolution in Unity State, and unified forces graduation timelines.
+- **Latest status (2026-12-25):** Rejection of Stephen Taker Riak Dong as candidate for 2027 spread from Mayom County to SPLM offices in Rubkona, Koch, and Guit counties. Local offices demand a transparent primary process over central party appointment (Eye Radio).
+- **What to watch:** Whether the SPLM National Secretariat addresses demands for primaries or enforces appointments ahead of the 2027 elections.
 
-### Healthcare System Distress & Civil Service Arrears
+### Election Candidate Nomination Fee Waiver
 - **First seen:** 2026-12-24
-- **Latest status (2026-12-24):** Strikes over nine consecutive months of unpaid salaries and incentives expanded from Yirol County Hospital (Lakes State) to Mvolo County Hospital (Western Equatoria). Simultaneously, Juba Teaching Hospital issued an emergency public appeal after power generator failures caused two patient deaths in 48 hours.
-- **What to watch:** Government intervention on salary arrears and power grid support for national referral hospitals.
+- **Latest status (2026-12-25):** President Kiir officially directed that all candidate nomination fees for the February 2027 elections be waived following political protests (Sudans Post).
+- **What to watch:** How the National Elections Commission (NEC) will address the resulting budget shortfall.
 
-### Sudan-South Sudan Pipeline & Security Agreements
-- **First seen:** 2026-12-24
-- **Latest status (2026-12-24):** Presidential Security Adviser Tut Gatluak secured signed commitments in Khartoum to reactivate oil transport mechanisms, border security, trade, and 500 university scholarships, even as Sudan closed its border with Ethiopia due to cross-border drone strikes.
-- **What to watch:** Operational reactivation of the oil pipeline and stability of northern export channels.
+### Healthcare Worker Salary Strike
+- **First seen:** 2026-12-22
+- **Latest status (2026-12-25):** Healthcare staff at Mvolo County Hospital joined the sit-in strike over missing pay, with workers entering the holidays owed up to nine months of salary arrears (Sudans Post).
+- **What to watch:** Government response to salary arrears and potential spread of healthcare strikes.
 
-### Nyamini Land Plot Freeze (Central Equatoria)
+### Security Forces Social Media Restrictions
 - **First seen:** 2026-12-24
-- **Latest status (2026-12-24):** Caretaker Governor Augustino Jadalla Wani ordered an immediate halt to all land plot documentation in Nyamini due to ongoing ownership disputes.
-- **What to watch:** Verification and zoning reviews by the State Ministry of Housing, Land, and Public Utilities.
+- **Latest status (2026-12-25):** NSS Director General Gen. Akech Tong Aleu issued a strict prohibition banning organized forces from posting social media photos in uniform carrying firearms (Eye Radio).
+- **What to watch:** Enforcement level across security branches leading up to the 2027 elections.
 
-### Censorship of Political Commentary
-- **First seen:** 2026-12-24
-- **Latest status (2026-12-24):** The Ministry of Culture officially banned a song by musician Malek Adut that criticized President Kiir and his daughter.
-- **What to watch:** Formal enforcement of the ban and state actions against artistic expression ahead of elections.
+### Western Equatoria Unified Forces Graduation
+- **First seen:** 2026-12-25
+- **Latest status (2026-12-25):** Caretaker Governor Badagbu Daniel Rimbasa announced upcoming graduation for former SPLM/A-IO fighters and police recruits in Western Equatoria (Sudans Post).
+- **What to watch:** Specific graduation dates and deployment of unified forces to gauge 2027 election security preparedness.
+
+### Sudan-South Sudan Oil and Border Trade Reactivation
+- **First seen:** 2026-12-25
+- **Latest status (2026-12-25):** Bilateral cooperation minutes signed in Khartoum to reactivate trade, oil infrastructure, and security mechanisms, focusing on pipeline stability via Sudan (Sudan Horizon, Sudan Tribune).
+- **What to watch:** Security condition of Heglig and Port Sudan export routes.
+
+### Juba Airport Bribery Allegations
+- **First seen:** 2026-12-25
+- **Latest status (2026-12-25):** Exiled journalist raised allegations of a $2.5 million drug-trafficking bribery scheme involving senior aviation officials at Juba International Airport (Sudans Post).
+- **What to watch:** Official aviation authority investigations or structural management reforms.
+
+### Nyamini Land Documentation Freeze
+- **First seen:** 2026-12-25
+- **Latest status (2026-12-25):** Freeze on land documentation in Nyamini, Central Equatoria remains active under gubernatorial order.
+- **What to watch:** Zoning review updates from the Central Equatoria State Ministry of Housing.
+
+### Sudan-Ethiopia Border Armed Conflict
+- **First seen:** 2026-12-25
+- **Latest status (2026-12-25):** Sudanese Army repelled an RSF attack originating from Ethiopian territory near Gedaref, prompting warnings from Ethiopia and threats of retaliatory strikes from Sudan (Al Jazeera, Sudan Tribune).
+- **What to watch:** Disruption of northern border trade routes relied upon by South Sudanese merchants.
+
+### US Sanctions on South Sudanese Officials
+- **First seen:** 2026-12-25
+- **Latest status (2026-12-25):** US announced new sanctions targeting senior South Sudanese officials over human rights concerns; Foreign Ministry formally rejected the sanctions (Yeni Safak, Eye Radio).
+- **What to watch:** Impact on international diplomatic relations and potential humanitarian aid cuts.
 
 ## Numbers log
-- **$20 million:** Amount to be auctioned by the Bank of South Sudan to commercial banks on Monday (2026-12-24, Eye Radio).
-- **9 months:** Period of unpaid salary and incentive arrears for striking public healthcare staff in Lakes State and Western Equatoria (2026-12-24, Sudans Post / Eye Radio).
-- **2 deaths:** Patient casualties at Juba Teaching Hospital caused by generator blackouts within 48 hours (2026-12-24, Sudans Post).
-- **500:** University scholarships for South Sudanese students agreed upon in Sudan bilateral talks (2026-12-24, Eye Radio / Sudan Tribune).
-- **265 kilometers:** Length of Sudan-Ethiopia border stretch closed by Sudan (2026-12-24, Ahram Online / NewsCord).
+- **$2.5 million**: Alleged bribery scheme linked to international drug trafficking at Juba International Airport (2026-12-25, Sudans Post).
+- **9 months / nearly a year**: Duration of unpaid salary arrears cited by striking healthcare staff at Mvolo County Hospital (2026-12-22 / 2026-12-25, Sudans Post).
 
 ## Rumors log
-- **Alleged Fake Ebola Announcement to Delay Elections:** Claim that Caretaker Health Minister Dak Duop Bichiok planned to announce a false Ebola case to trigger an emergency and delay the 2027 elections. | **Label:** Likely baseless. | **Date:** 2026-12-24. | **Outcome:** Minister Bichiok issued a formal denial; no clinical data supports Ebola presence (Sudans Post).
-- **Detention of Music Producers Linked to Banned Song:** Claim that security personnel arrested producers and promoters of Malek Adut’s banned song. | **Label:** Unverified. | **Date:** 2026-12-24. | **Outcome:** Song ban confirmed by Ministry of Culture, but no arrests confirmed by police or human rights groups (Sudans Post).
+- **Claim:** Health Ministry planned to fake an Ebola outbreak to impose lockdowns and delay the 2027 elections.
+  - **Label:** Likely baseless.
+  - **Date:** 2026-12-23.
+  - **Outcome:** Refuted by Caretaker Health Minister Dak Duop Bichiok; zero Ebola cases confirmed in South Sudan (Sudans Post, Eye Radio).
+- **Claim:** Gen. Paul Malong (SSUF/A) negotiated a secret backchannel deal with Juba to return.
+  - **Label:** Likely baseless.
+  - **Date:** 2026-12-25.
+  - **Outcome:** Explicitly denied by Malong in a Christmas message (Sudans Post).
+- **Claim:** Security personnel detained individuals involved in producing Malek Adut's banned song criticizing the President.
+  - **Label:** Unverified.
+  - **Date:** 2026-12-25.
+  - **Outcome:** Song ban confirmed, but reported detentions remain unverified by police or rights monitors (Sudans Post).
 
 ## Open questions
-- Will the National Elections Commission process refunds for presidential candidates who paid nomination fees prior to President Kiir's waiver?
-- Will the Central Bank's $20 million forex auction stabilize local currency liquidity or reduce retail fuel prices at Nilepet stations?
-- How will the SPLM national leadership respond to Mayom County's rejection of Stephen Taker Riak Dong's nomination in Unity State?
-- Will government intervention resolve the nine-month civil service pay arrears driving public hospital strikes?
+- How will the National Elections Commission cover the operational budget gap resulting from the nomination fee waiver?
+- Will the SPLM National Secretariat hold primaries in Unity State or maintain the nomination of Stephen Taker Riak Dong?
+- When will the graduation of unified forces in Western Equatoria take place?
+- Can cross-border oil pipelines and trade mechanisms remain functional amidst ongoing RSF activity near the Gedaref border area?
